@@ -1,0 +1,35 @@
+{
+  "case_id": "local-intake-case-001",
+  "deterministic_runtime_replay_enabled": false,
+  "missing_refs": [
+    "capability_versions"
+  ],
+  "production_decision_authority": false,
+  "replay_ready": false,
+  "required_refs": {
+    "capability_versions": [],
+    "decision_spec_hash": "18a835eaf9b00c215f74607823851ff43d81083e9742e48b04ca3f2f6866f559",
+    "evidence_manifest": {
+      "append_only": true,
+      "case_id": "local-intake-case-001",
+      "delete_authority": false,
+      "event_count": 6,
+      "event_hashes": [
+        "c260a8e8867ad6b8f97f29e2fbc1cda0ade397f6092d9c578fd4688fd0db6eb2",
+        "59b00b089df2e090c6f433dfe8e827b58e411ec1ed7ff5f8c264793f66920fca",
+        "cdda830f03b704e67a95dc480063d450af0652aad8c03785ed4678c4b19ea11d",
+        "d3cf7a917d6b512596b53f0513b95f87f146e6fae7d82109cfec52ae15c608ac",
+        "a1844d745c1508738e549760333b0bf45b27964c77d533dbcb8387c445cfdb02",
+        "28f49bd8125c1059997ac8c3c44cd5b7c5e545378ec0c09a748b352fa49859a5"
+      ],
+      "manifest_hash": "dc069fd0db3aab261bd59077a66cd3350b13d3eee4343ee41815249f4f994020",
+      "runtime_authority": false,
+      "schema_version": "dip-case-store-manifest/v1"
+    },
+    "policy_version": "policy-config-service@0.1.0-pre",
+    "simulation_input_set": "default-simulation-cases/v1"
+  },
+  "runtime_authority": false,
+  "schema_version": "dip-replay-readiness-contract/v1",
+  "write_access": false
+}

@@ -1,0 +1,29 @@
+{
+  "fixture_count": 3,
+  "fixture_dir": "fixtures/source-ingestion",
+  "fixture_secrets_must_be_redacted": true,
+  "fixtures": [
+    {
+      "contains_fixture_secret": true,
+      "file_name": "trading-ticker-snapshot.json",
+      "payload_hash": "sha256:7f71b257a71b2109fe8a3da5e3281562155c5b1db32f2d2f087581ff38b4f834"
+    },
+    {
+      "contains_fixture_secret": true,
+      "file_name": "trading-order-state.json",
+      "payload_hash": "sha256:89fe18c33a7331d3179e858c2ca44c34ebdd0d36522ab8a214e7c7f51ac3b719"
+    },
+    {
+      "contains_fixture_secret": true,
+      "file_name": "support-ticket-state.json",
+      "payload_hash": "sha256:e276c368e2689c9fd4596b798447a027e5a4231458199723489a10ea0b007691"
+    }
+  ],
+  "fixtures_are_dev_only": true,
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-pack-source-fixture-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

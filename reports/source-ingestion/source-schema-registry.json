@@ -1,0 +1,212 @@
+{
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_count": 5,
+  "schema_version": "dip-source-schema-registry/v1",
+  "schemas": [
+    {
+      "blocked_authority_flags": [
+        "execution_authority",
+        "mutation_authority",
+        "broker_write_authority",
+        "production_decision_authority"
+      ],
+      "compatibility_status": "current",
+      "owning_pack": "trading-pack",
+      "replay_eligible": true,
+      "required_authority_flags": [
+        "read_authority",
+        "proposal_authority",
+        "simulation_authority",
+        "replay_authority",
+        "execution_authority",
+        "mutation_authority",
+        "production_decision_authority"
+      ],
+      "required_tags": [
+        "spine_version",
+        "source_event_id",
+        "correlation_id",
+        "idempotency_key",
+        "product_pack",
+        "source_service",
+        "source_adapter",
+        "source_operation",
+        "source_mode",
+        "ingested_at",
+        "evidence",
+        "authority",
+        "privacy",
+        "lineage",
+        "quality",
+        "payload"
+      ],
+      "schema_version": "trading.market_snapshot/v1",
+      "source_adapter": "trading-pack.ticker.adapter.v1"
+    },
+    {
+      "blocked_authority_flags": [
+        "execution_authority",
+        "mutation_authority",
+        "broker_write_authority",
+        "production_decision_authority"
+      ],
+      "compatibility_status": "current",
+      "owning_pack": "trading-pack",
+      "replay_eligible": true,
+      "required_authority_flags": [
+        "read_authority",
+        "proposal_authority",
+        "simulation_authority",
+        "replay_authority",
+        "execution_authority",
+        "mutation_authority",
+        "production_decision_authority"
+      ],
+      "required_tags": [
+        "spine_version",
+        "source_event_id",
+        "correlation_id",
+        "idempotency_key",
+        "product_pack",
+        "source_service",
+        "source_adapter",
+        "source_operation",
+        "source_mode",
+        "ingested_at",
+        "evidence",
+        "authority",
+        "privacy",
+        "lineage",
+        "quality",
+        "payload"
+      ],
+      "schema_version": "trading.order_state/v1",
+      "source_adapter": "trading-pack.order.adapter.v1"
+    },
+    {
+      "blocked_authority_flags": [
+        "execution_authority",
+        "mutation_authority",
+        "broker_write_authority",
+        "production_decision_authority"
+      ],
+      "compatibility_status": "current",
+      "owning_pack": "trading-pack",
+      "replay_eligible": true,
+      "required_authority_flags": [
+        "read_authority",
+        "proposal_authority",
+        "simulation_authority",
+        "replay_authority",
+        "execution_authority",
+        "mutation_authority",
+        "production_decision_authority"
+      ],
+      "required_tags": [
+        "spine_version",
+        "source_event_id",
+        "correlation_id",
+        "idempotency_key",
+        "product_pack",
+        "source_service",
+        "source_adapter",
+        "source_operation",
+        "source_mode",
+        "ingested_at",
+        "evidence",
+        "authority",
+        "privacy",
+        "lineage",
+        "quality",
+        "payload"
+      ],
+      "schema_version": "trading.payoff_scenario/v1",
+      "source_adapter": "trading-pack.payoff.adapter.v1"
+    },
+    {
+      "blocked_authority_flags": [
+        "execution_authority",
+        "mutation_authority",
+        "broker_write_authority",
+        "production_decision_authority"
+      ],
+      "compatibility_status": "current",
+      "owning_pack": "trading-pack",
+      "replay_eligible": true,
+      "required_authority_flags": [
+        "read_authority",
+        "proposal_authority",
+        "simulation_authority",
+        "replay_authority",
+        "execution_authority",
+        "mutation_authority",
+        "production_decision_authority"
+      ],
+      "required_tags": [
+        "spine_version",
+        "source_event_id",
+        "correlation_id",
+        "idempotency_key",
+        "product_pack",
+        "source_service",
+        "source_adapter",
+        "source_operation",
+        "source_mode",
+        "ingested_at",
+        "evidence",
+        "authority",
+        "privacy",
+        "lineage",
+        "quality",
+        "payload"
+      ],
+      "schema_version": "trading.candidate_universe/v1",
+      "source_adapter": "trading-pack.screener.adapter.v1"
+    },
+    {
+      "blocked_authority_flags": [
+        "execution_authority",
+        "mutation_authority",
+        "broker_write_authority",
+        "production_decision_authority"
+      ],
+      "compatibility_status": "current",
+      "owning_pack": "support-pack",
+      "replay_eligible": true,
+      "required_authority_flags": [
+        "read_authority",
+        "proposal_authority",
+        "simulation_authority",
+        "replay_authority",
+        "execution_authority",
+        "mutation_authority",
+        "production_decision_authority"
+      ],
+      "required_tags": [
+        "spine_version",
+        "source_event_id",
+        "correlation_id",
+        "idempotency_key",
+        "product_pack",
+        "source_service",
+        "source_adapter",
+        "source_operation",
+        "source_mode",
+        "ingested_at",
+        "evidence",
+        "authority",
+        "privacy",
+        "lineage",
+        "quality",
+        "payload"
+      ],
+      "schema_version": "support.ticket_state/v1",
+      "source_adapter": "support-pack.ticket.adapter.v1"
+    }
+  ],
+  "service_id": "source-ingestion-service",
+  "versioned": true,
+  "write_access": false
+}

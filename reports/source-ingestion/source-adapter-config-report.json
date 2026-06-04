@@ -1,0 +1,21 @@
+{
+  "adapter_ids": [
+    "trading-pack.ticker.adapter.v1",
+    "trading-pack.order.adapter.v1",
+    "support-pack.ticket.adapter.v1"
+  ],
+  "config_dir": "configs/source-adapters",
+  "config_files": [
+    "trading-ticker.json",
+    "trading-order.json",
+    "support-ticket.json"
+  ],
+  "live_calls_by_default": false,
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-adapter-config-report/v1",
+  "secrets_in_configs": false,
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

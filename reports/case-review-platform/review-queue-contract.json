@@ -1,0 +1,99 @@
+{
+  "count": 5,
+  "items": [
+    {
+      "assignee": "platform-operator",
+      "blocked_claims": [
+        "runtime_authority",
+        "write_access",
+        "production_decision_authority",
+        "ai_approval"
+      ],
+      "case_id": "local-intake-case-001",
+      "created_at": "2026-05-24T00:00:00Z",
+      "queue_id": "local-intake-case-001-queue-001",
+      "required_action": "none",
+      "runtime_authority": false,
+      "severity": "medium",
+      "sla_status": "complete",
+      "state": "review_approved",
+      "write_access": false
+    },
+    {
+      "assignee": "unassigned",
+      "blocked_claims": [
+        "runtime_authority",
+        "write_access",
+        "production_decision_authority",
+        "ai_approval"
+      ],
+      "case_id": "review-case-002",
+      "created_at": "2026-05-24T00:00:00Z",
+      "queue_id": "review-case-002-queue-001",
+      "required_action": "resolve_blocked_claims",
+      "runtime_authority": false,
+      "severity": "authority",
+      "sla_status": "blocked",
+      "state": "blocked",
+      "write_access": false
+    },
+    {
+      "assignee": "platform-operator",
+      "blocked_claims": [
+        "runtime_authority",
+        "write_access",
+        "production_decision_authority",
+        "ai_approval"
+      ],
+      "case_id": "review-case-003",
+      "created_at": "2026-05-24T00:00:00Z",
+      "queue_id": "review-case-003-queue-001",
+      "required_action": "update_decision_spec",
+      "runtime_authority": false,
+      "severity": "governance",
+      "sla_status": "due",
+      "state": "changes_requested",
+      "write_access": false
+    },
+    {
+      "assignee": "unassigned",
+      "blocked_claims": [
+        "runtime_authority",
+        "write_access",
+        "production_decision_authority",
+        "ai_approval"
+      ],
+      "case_id": "review-case-004",
+      "created_at": "2026-05-24T00:00:00Z",
+      "queue_id": "review-case-004-queue-001",
+      "required_action": "complete_review",
+      "runtime_authority": false,
+      "severity": "medium",
+      "sla_status": "due",
+      "state": "review_required",
+      "write_access": false
+    },
+    {
+      "assignee": "unassigned",
+      "blocked_claims": [
+        "runtime_authority",
+        "write_access",
+        "production_decision_authority",
+        "ai_approval"
+      ],
+      "case_id": "review-case-005",
+      "created_at": "2026-05-24T00:00:00Z",
+      "queue_id": "review-case-005-queue-001",
+      "required_action": "reopen_or_close_review",
+      "runtime_authority": false,
+      "severity": "operational",
+      "sla_status": "expired",
+      "state": "expired",
+      "write_access": false
+    }
+  ],
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-review-queue-contract/v1",
+  "write_access": false
+}

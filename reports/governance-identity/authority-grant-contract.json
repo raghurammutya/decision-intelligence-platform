@@ -1,0 +1,47 @@
+{
+  "blocked_attempts": [
+    {
+      "authority_type": "execution_authority",
+      "blocked": true,
+      "reason": "execution_authority is blocked in the first wedge"
+    },
+    {
+      "authority_type": "mutation_authority",
+      "blocked": true,
+      "reason": "mutation_authority is blocked in the first wedge"
+    },
+    {
+      "authority_type": "secret_authority",
+      "blocked": true,
+      "reason": "secret_authority is blocked in the first wedge"
+    }
+  ],
+  "grants": [
+    {
+      "approval_ref": "iteration-c-contract",
+      "authority_type": "read_authority",
+      "expiry": "2026-05-25T00:00:00Z",
+      "scope": "case-review-platform",
+      "subject": "platform-operator"
+    },
+    {
+      "approval_ref": "iteration-c-contract",
+      "authority_type": "approval_authority",
+      "expiry": "2026-05-25T00:00:00Z",
+      "scope": "review-evidence-only",
+      "subject": "platform-operator"
+    },
+    {
+      "approval_ref": "iteration-c-contract",
+      "authority_type": "proposal_authority",
+      "expiry": "2026-05-25T00:00:00Z",
+      "scope": "decision-spec-draft",
+      "subject": "dip-agent"
+    }
+  ],
+  "mutation_authority": false,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-authority-grant-contract/v1",
+  "secret_authority": false
+}

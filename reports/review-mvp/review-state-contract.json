@@ -1,0 +1,19 @@
+{
+  "runtime_authority": false,
+  "schema_version": "dip-review-state-contract/v1",
+  "states": [
+    "intake_recorded",
+    "preflight_complete",
+    "simulation_complete",
+    "diff_complete",
+    "approval_required",
+    "review_required",
+    "changes_requested",
+    "review_approved",
+    "not_applicable",
+    "expired",
+    "blocked"
+  ],
+  "terminal_runtime_state_present": false,
+  "write_access": false
+}

@@ -1,0 +1,56 @@
+{
+  "blocked_count": 2,
+  "passed": true,
+  "production_decision_authority": false,
+  "promotions": [
+    {
+      "adapter_id": "trading-pack.ticker.adapter.v1",
+      "promotion_state": "shared_context_ready",
+      "unblock_conditions": []
+    },
+    {
+      "adapter_id": "trading-pack.order.adapter.v1",
+      "promotion_state": "dev_certified",
+      "unblock_conditions": [
+        "capture valid observed projection evidence"
+      ]
+    },
+    {
+      "adapter_id": "trading-pack.payoff.adapter.v1",
+      "promotion_state": "contract_ready",
+      "unblock_conditions": [
+        "implement SourceAdapter class",
+        "add adapter config",
+        "add pack-owned fixture",
+        "run certification probe"
+      ]
+    },
+    {
+      "adapter_id": "trading-pack.screener.adapter.v1",
+      "promotion_state": "contract_ready",
+      "unblock_conditions": [
+        "implement SourceAdapter class",
+        "add adapter config",
+        "add pack-owned fixture",
+        "run certification probe"
+      ]
+    },
+    {
+      "adapter_id": "support-pack.ticket.adapter.v1",
+      "promotion_state": "shared_context_ready",
+      "unblock_conditions": []
+    }
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-pack-certification-promotion-report/v1",
+  "service_id": "source-ingestion-service",
+  "shared_context_ready_count": 2,
+  "states": [
+    "contract_ready",
+    "fixture_observed",
+    "dev_certified",
+    "review_certified",
+    "shared_context_ready"
+  ],
+  "write_access": false
+}

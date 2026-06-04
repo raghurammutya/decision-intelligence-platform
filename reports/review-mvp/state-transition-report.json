@@ -1,0 +1,18 @@
+{
+  "failures": [],
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "runtime_state_present": false,
+  "schema_version": "dip-state-transition-report/v1",
+  "state": "review_approved",
+  "states": [
+    "intake_recorded",
+    "preflight_complete",
+    "simulation_complete",
+    "diff_complete",
+    "approval_required",
+    "review_approved"
+  ],
+  "valid": true,
+  "write_access": false
+}

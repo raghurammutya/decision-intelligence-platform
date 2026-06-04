@@ -1,0 +1,17 @@
+{
+  "blocked_claims": [
+    "migration_files_missing",
+    "rollback_plan_missing",
+    "production_migration_not_executed"
+  ],
+  "data_retention_policy_required": true,
+  "migration_files_observed": false,
+  "migration_files_required": true,
+  "migration_strategy": "contract_first_not_executed",
+  "production_migration_executed": false,
+  "rollback_plan_observed": false,
+  "rollback_plan_required": true,
+  "runtime_authority": false,
+  "schema_version": "dip-migration-evidence-contract/v1",
+  "write_access": false
+}

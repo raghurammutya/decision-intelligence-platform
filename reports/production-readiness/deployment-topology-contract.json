@@ -1,0 +1,17 @@
+{
+  "blocked_claims": [
+    "container_image_not_defined",
+    "deployment_target_not_observed",
+    "scaling_not_validated"
+  ],
+  "container_image_defined": false,
+  "deployment_target": "contract_only",
+  "health_check_defined": true,
+  "horizontal_scaling_validated": false,
+  "production_decision_authority": false,
+  "readiness_check_defined": true,
+  "runtime_authority": false,
+  "schema_version": "dip-deployment-topology-contract/v1",
+  "topology": "single_service_pre_runtime_api_plus_static_operator_ui",
+  "write_access": false
+}

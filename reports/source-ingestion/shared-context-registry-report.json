@@ -1,0 +1,16 @@
+{
+  "context_count": 2,
+  "lookup_modes": [
+    "context_id",
+    "projection_id",
+    "product_pack",
+    "purpose"
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "registry_ref": "reports/source-ingestion/shared-context-registry.json",
+  "runtime_authority": false,
+  "schema_version": "dip-shared-context-registry-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

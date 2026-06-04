@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-pack-onboarding-template-report/v1",
+  "service_id": "source-ingestion-service",
+  "template": {
+    "production_decision_authority": false,
+    "promotion_path": [
+      "contract_ready",
+      "fixture_observed",
+      "certified",
+      "shared_context_ready"
+    ],
+    "required_contract_sections": [
+      "adapter_id",
+      "product_pack",
+      "source_service",
+      "source_operation",
+      "projection_schema",
+      "freshness_window_seconds",
+      "ttl_seconds",
+      "redaction_policy"
+    ],
+    "required_evidence": [
+      "adapter certification",
+      "freshness policy",
+      "privacy redaction",
+      "authority denial",
+      "quarantine path",
+      "shared context projection"
+    ],
+    "required_files": [
+      "configs/source-adapters/{pack}-{source}.json",
+      "fixtures/source-ingestion/{pack}-{source}.json",
+      "tests/source_adapter_certification"
+    ],
+    "runtime_authority": false,
+    "schema_version": "dip-pack-source-onboarding-template/v1",
+    "write_access": false
+  },
+  "template_ref": "docs/source-ingestion-pack-onboarding-template.json",
+  "write_access": false
+}

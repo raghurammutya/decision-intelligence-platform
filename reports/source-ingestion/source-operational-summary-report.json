@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-operational-summary-report/v1",
+  "service_id": "source-ingestion-service",
+  "summary": {
+    "accepted_count": 2,
+    "blocked_authority_attempts": 1,
+    "quarantine_count": 1,
+    "reviewer_backlog": 1,
+    "stale_or_expired_count": 1,
+    "uncertified_adapter_count": 3
+  },
+  "write_access": false
+}

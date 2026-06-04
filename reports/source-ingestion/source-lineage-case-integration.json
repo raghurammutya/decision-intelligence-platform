@@ -1,0 +1,52 @@
+{
+  "case_id": "source-ingestion-case-001",
+  "edges": [
+    {
+      "from": "projection:trading.market_snapshot:v1:ticker-event-001",
+      "relationship": "recorded_as",
+      "to": "evidence:ticker-event-001"
+    },
+    {
+      "from": "evidence:ticker-event-001",
+      "relationship": "belongs_to",
+      "to": "case:source-ingestion-case-001"
+    },
+    {
+      "from": "evidence:ticker-event-001",
+      "relationship": "can_seed",
+      "to": "simulation:ticker-event-001"
+    },
+    {
+      "from": "case:source-ingestion-case-001",
+      "relationship": "requires_review",
+      "to": "approval:source-ingestion-case-001:review-only"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "case:source-ingestion-case-001",
+      "type": "case"
+    },
+    {
+      "node_id": "projection:trading.market_snapshot:v1:ticker-event-001",
+      "type": "projection"
+    },
+    {
+      "node_id": "evidence:ticker-event-001",
+      "type": "case_evidence"
+    },
+    {
+      "node_id": "simulation:ticker-event-001",
+      "type": "simulation_input"
+    },
+    {
+      "node_id": "approval:source-ingestion-case-001:review-only",
+      "type": "review_approval"
+    }
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-lineage-case-integration/v1",
+  "write_access": false
+}

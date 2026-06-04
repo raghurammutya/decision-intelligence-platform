@@ -1,0 +1,67 @@
+{
+  "adapters": [
+    {
+      "adapter_id": "trading-pack.ticker.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "certified",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true
+    },
+    {
+      "adapter_id": "trading-pack.order.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "contract_ready",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true
+    },
+    {
+      "adapter_id": "trading-pack.payoff.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "contract_ready",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true
+    },
+    {
+      "adapter_id": "trading-pack.screener.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "contract_ready",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true
+    },
+    {
+      "adapter_id": "support-pack.ticket.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "contract_ready",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true
+    }
+  ],
+  "certified_or_contract_ready_count": 5,
+  "pack_adapter_usable_when_certified": true,
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-pack-adapter-certification-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

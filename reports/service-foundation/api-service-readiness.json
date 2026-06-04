@@ -1,0 +1,20 @@
+{
+  "blocked_claims": [
+    "production_durable_database_not_attached",
+    "database_migrations_not_defined",
+    "external_write_adapters_blocked"
+  ],
+  "failures": [],
+  "fastapi_adapter_status": "not_attached_dependency_free_skeleton",
+  "iteration": "A-service-foundation",
+  "local_json_storage_ready": true,
+  "openapi_contract_ready": true,
+  "passed": true,
+  "production_decision_authority": false,
+  "route_registry_ready": true,
+  "runtime_authority": false,
+  "schema_version": "dip-service-readiness/v1",
+  "service_surface": "dependency_free_local_api",
+  "validation_script_integrated": true,
+  "write_access": false
+}

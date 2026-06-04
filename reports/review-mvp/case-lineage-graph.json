@@ -1,0 +1,75 @@
+{
+  "case_id": "local-intake-case-001",
+  "edges": [
+    {
+      "from": "decision_spec",
+      "relationship": "contributes_to",
+      "to": "policy_preflight"
+    },
+    {
+      "from": "policy_preflight",
+      "relationship": "contributes_to",
+      "to": "simulation"
+    },
+    {
+      "from": "simulation",
+      "relationship": "contributes_to",
+      "to": "decision_diff"
+    },
+    {
+      "from": "decision_diff",
+      "relationship": "contributes_to",
+      "to": "review_queue"
+    },
+    {
+      "from": "review_queue",
+      "relationship": "contributes_to",
+      "to": "review_action"
+    },
+    {
+      "from": "review_action",
+      "relationship": "contributes_to",
+      "to": "case_manifest"
+    }
+  ],
+  "nodes": [
+    {
+      "case_id": "local-intake-case-001",
+      "label": "Decision Spec",
+      "node_id": "decision_spec"
+    },
+    {
+      "case_id": "local-intake-case-001",
+      "label": "Policy Preflight",
+      "node_id": "policy_preflight"
+    },
+    {
+      "case_id": "local-intake-case-001",
+      "label": "Simulation",
+      "node_id": "simulation"
+    },
+    {
+      "case_id": "local-intake-case-001",
+      "label": "Decision Diff",
+      "node_id": "decision_diff"
+    },
+    {
+      "case_id": "local-intake-case-001",
+      "label": "Review Queue",
+      "node_id": "review_queue"
+    },
+    {
+      "case_id": "local-intake-case-001",
+      "label": "Review Action",
+      "node_id": "review_action"
+    },
+    {
+      "case_id": "local-intake-case-001",
+      "label": "Case Manifest",
+      "node_id": "case_manifest"
+    }
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-case-lineage-graph/v1",
+  "write_access": false
+}

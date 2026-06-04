@@ -1,0 +1,30 @@
+{
+  "agent_proposal_status": 202,
+  "ai_approval_status": 403,
+  "ai_can_approve": false,
+  "ai_can_propose": true,
+  "external_idp_adapter_contract_ready": true,
+  "local_dev_identity_observed": true,
+  "operator_roles": [
+    {
+      "actor_id": "platform-operator",
+      "roles": [
+        "reviewer",
+        "case_investigator",
+        "auditor"
+      ]
+    },
+    {
+      "actor_id": "dip-agent",
+      "roles": [
+        "proposal_writer"
+      ]
+    }
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "production_idp_integrated": false,
+  "runtime_authority": false,
+  "schema_version": "dip-identity-integration-report/v1",
+  "write_access": false
+}

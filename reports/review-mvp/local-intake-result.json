@@ -1,0 +1,108 @@
+{
+  "case_id": "review-case-005",
+  "case_manifest": {
+    "append_only": true,
+    "case_id": "review-case-005",
+    "delete_authority": false,
+    "event_count": 5,
+    "event_hashes": [
+      "270be4e59dd8b3b1ae3fb62888783197e07c2579f3adfa702323190f1bdbb13e",
+      "b2b323e0041ca907d96b100f8dc9a2b4bc698d5f340f6f551fd4bc98da84901b",
+      "81936f16345c131d1ed994f12fea869e32820d4b9ac093170ef204b1c824f7cc",
+      "035ee2677c98efbdde474bb3a1d816d4bdcfdabcca3ea44e81f4ee8f149f9b37",
+      "e3027663606c114cd06c18e4b2fbcaf242ef013b5ff5022d98e8e1a6fb68bfd6"
+    ],
+    "manifest_hash": "2e736eab20ee92bbfca75fb1d10f04550118af13c3b8109938dbb00f984a6968",
+    "runtime_authority": false,
+    "schema_version": "dip-case-store-manifest/v1"
+  },
+  "changed_outcome_count": 3,
+  "decision_diff_summary": {
+    "approval_impact": "approval_required",
+    "capability_dependency_impact": "unchanged",
+    "changed_outcome_count": 3,
+    "cost_impact": "not_estimated_pre_runtime",
+    "decision_id": "local-intake-expired-decision-001",
+    "policy_impact": "approval_required",
+    "risk_changed": false,
+    "runtime_authority": false,
+    "schema_version": "dip-decision-diff-summary/v1",
+    "side_effects_executed": false,
+    "write_access": false
+  },
+  "decision_id": "local-intake-expired-decision-001",
+  "preflight_decision": "approval_required",
+  "production_decision_authority": false,
+  "replay_readiness": {
+    "case_id": "review-case-005",
+    "deterministic_runtime_replay_enabled": false,
+    "missing_refs": [],
+    "production_decision_authority": false,
+    "replay_ready": true,
+    "required_refs": {
+      "capability_versions": [
+        "policy-config-service@0.1.0-pre"
+      ],
+      "decision_spec_hash": "9b3f36bdd386221fa9fee075c159f229a57a2bc54022905038da4bb206a00567",
+      "evidence_manifest": {
+        "append_only": true,
+        "case_id": "review-case-005",
+        "delete_authority": false,
+        "event_count": 5,
+        "event_hashes": [
+          "270be4e59dd8b3b1ae3fb62888783197e07c2579f3adfa702323190f1bdbb13e",
+          "b2b323e0041ca907d96b100f8dc9a2b4bc698d5f340f6f551fd4bc98da84901b",
+          "81936f16345c131d1ed994f12fea869e32820d4b9ac093170ef204b1c824f7cc",
+          "035ee2677c98efbdde474bb3a1d816d4bdcfdabcca3ea44e81f4ee8f149f9b37",
+          "e3027663606c114cd06c18e4b2fbcaf242ef013b5ff5022d98e8e1a6fb68bfd6"
+        ],
+        "manifest_hash": "2e736eab20ee92bbfca75fb1d10f04550118af13c3b8109938dbb00f984a6968",
+        "runtime_authority": false,
+        "schema_version": "dip-case-store-manifest/v1"
+      },
+      "policy_version": "policy-config-service@0.1.0-pre",
+      "simulation_input_set": "default-simulation-cases/v1"
+    },
+    "runtime_authority": false,
+    "schema_version": "dip-replay-readiness-contract/v1",
+    "write_access": false
+  },
+  "runtime_authority": false,
+  "schema_version": "dip-local-intake-result/v1",
+  "side_effects_executed": false,
+  "simulation_case_count": 3,
+  "state": "approval_required",
+  "state_transition_report": {
+    "failures": [],
+    "production_decision_authority": false,
+    "runtime_authority": false,
+    "runtime_state_present": false,
+    "schema_version": "dip-state-transition-report/v1",
+    "state": "approval_required",
+    "states": [
+      "intake_recorded",
+      "preflight_complete",
+      "simulation_complete",
+      "diff_complete",
+      "approval_required"
+    ],
+    "valid": true,
+    "write_access": false
+  },
+  "trust_summary": {
+    "classifications": [
+      "observed"
+    ],
+    "items": [
+      "approval_incomplete",
+      "replay_not_verified"
+    ],
+    "production_decision_authority": false,
+    "runtime_authority": false,
+    "schema_version": "dip-trust-summary/v1",
+    "state": "approval_required",
+    "unknown_classifications": [],
+    "write_access": false
+  },
+  "write_access": false
+}

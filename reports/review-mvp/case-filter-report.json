@@ -1,0 +1,27 @@
+{
+  "count": 1,
+  "filters": {
+    "blocked_claim": "runtime_authority",
+    "state": "blocked"
+  },
+  "items": [
+    {
+      "case_id": "review-case-002",
+      "event_count": 6,
+      "required_action": "resolve_blocked_claims",
+      "runtime_authority": false,
+      "severity": "authority",
+      "sla_status": "blocked",
+      "state": "blocked",
+      "trust_summary": [
+        "blocked_claims_present",
+        "replay_not_verified",
+        "runtime_denied"
+      ],
+      "write_access": false
+    }
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-case-filter-report/v1",
+  "write_access": false
+}

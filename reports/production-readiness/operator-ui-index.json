@@ -1,0 +1,23 @@
+{
+  "links": [
+    "reports/product-plan/operator-dashboard.html",
+    "reports/review-mvp/review-workspace.html",
+    "reports/service-foundation/api-service-readiness.json",
+    "reports/case-review-platform/case-review-platform-contract.json",
+    "reports/governance-identity/iteration-c-acceptance.json",
+    "reports/capability-pack-registry/iteration-d-acceptance.json",
+    "reports/production-readiness/iteration-e-acceptance.json"
+  ],
+  "operator_index": "reports/production-readiness/operator-index.html",
+  "runtime_authority": false,
+  "schema_version": "dip-operator-ui-index/v1",
+  "workspace_sections": [
+    "review_queue",
+    "case_investigation",
+    "replay",
+    "capability_graph",
+    "governance_identity",
+    "product_pack_registry"
+  ],
+  "write_access": false
+}

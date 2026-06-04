@@ -1,0 +1,85 @@
+{
+  "adapters": [
+    {
+      "adapter_id": "trading-pack.ticker.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "certified",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true,
+      "unblock_conditions": []
+    },
+    {
+      "adapter_id": "trading-pack.order.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "contract_ready",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true,
+      "unblock_conditions": [
+        "capture valid observed projection evidence"
+      ]
+    },
+    {
+      "adapter_id": "trading-pack.payoff.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "contract_ready",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true,
+      "unblock_conditions": [
+        "implement SourceAdapter class",
+        "add adapter config",
+        "add pack-owned fixture",
+        "run certification probe"
+      ]
+    },
+    {
+      "adapter_id": "trading-pack.screener.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "contract_ready",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true,
+      "unblock_conditions": [
+        "implement SourceAdapter class",
+        "add adapter config",
+        "add pack-owned fixture",
+        "run certification probe"
+      ]
+    },
+    {
+      "adapter_id": "support-pack.ticket.adapter.v1",
+      "authority_denial_validation_passed": true,
+      "certification_state": "certified",
+      "freshness_validation_passed": true,
+      "privacy_validation_passed": true,
+      "quarantine_path_validation_passed": true,
+      "replay_snapshot_validation_passed": true,
+      "runtime_authority": false,
+      "source_contract_valid": true,
+      "unblock_conditions": []
+    }
+  ],
+  "all_registry_adapters_classified": true,
+  "contract_ready_count": 3,
+  "implemented_count": 3,
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-adapter-certification-expansion-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

@@ -1,0 +1,553 @@
+{
+  "info": {
+    "description": "Local pilot app for governed decision review, storage, identity, UI, and audit export.",
+    "title": "DIP Pre-Runtime Pilot API",
+    "version": "0.2.0-pre"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/api/v1/capability-registry": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Read capability registry",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/api/v1/cases": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "List cases",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/api/v1/cases/{case_id}:approve-review": {
+      "post": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Record review approval evidence",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/api/v1/cases/{case_id}:request-changes": {
+      "post": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Record requested changes evidence",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/api/v1/decisions:intake": {
+      "post": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Record decision intake evidence",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/api/v1/governance/audit-export": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Export audit evidence bundle",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/api/v1/source/adapters": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "List source adapter registry",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/api/v1/source/intake": {
+      "post": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Record source projection intake evidence",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/api/v1/source/projections": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "List governed source projections",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/api/v1/source/quarantine": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "List source quarantine queue",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/health": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Health check",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/ready": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Readiness check",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/ui": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Operator UI shell",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/ui/capabilities": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Capability registry UI",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/ui/cases": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Case list UI",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/ui/governance": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Governance and audit UI",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/ui/investigation": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Investigation UI",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    },
+    "/ui/review-queue": {
+      "get": {
+        "parameters": [
+          {
+            "in": "header",
+            "name": "x-correlation-id",
+            "required": false
+          },
+          {
+            "in": "header",
+            "name": "idempotency-key",
+            "required": false
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Evidence accepted"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Review queue UI",
+        "x-dip-runtime-authority": false,
+        "x-dip-write-access": false
+      }
+    }
+  },
+  "x-dip-production-decision-authority": false,
+  "x-dip-runtime-authority": false,
+  "x-dip-write-access": false
+}

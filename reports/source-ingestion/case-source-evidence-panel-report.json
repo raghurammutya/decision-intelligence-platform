@@ -1,0 +1,63 @@
+{
+  "panel": {
+    "case_id": "source-to-decision-case-001",
+    "freshness_state": "fresh",
+    "lineage": {
+      "adapter_version": "1.0.0",
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "schema_version": "trading.market_snapshot/v1",
+      "source_payload_hash": "sha256:cfb338295dc6d04bf292508b4779201053359990caeb730b26eb19930bf3b0ce",
+      "source_registry_ref": "reports/source-ingestion/source-registry.json"
+    },
+    "projection_summary": {
+      "payload_hash": "sha256:cfb338295dc6d04bf292508b4779201053359990caeb730b26eb19930bf3b0ce",
+      "product_pack": "trading-pack",
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "raw_payload_returned": false,
+      "runtime_authority": false,
+      "schema_version": "trading.market_snapshot/v1",
+      "source_event_id": "ticker-event-001",
+      "source_service": "ticker_service",
+      "write_access": false
+    },
+    "quality_score": {
+      "max_score": 100,
+      "production_decision_authority": false,
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "quality_band": "trusted",
+      "runtime_authority": false,
+      "schema_version": "dip-source-quality-score/v1",
+      "score": 100,
+      "score_parts": {
+        "authority_safety": 15,
+        "completeness": 20,
+        "freshness": 20,
+        "lineage": 10,
+        "privacy_tags": 15,
+        "schema_support": 20
+      },
+      "source_event_id": "ticker-event-001",
+      "write_access": false
+    },
+    "raw_payload_returned": false,
+    "reviewer_disposition": {
+      "actor": "platform-operator",
+      "auto_release": false,
+      "disposition": "approve_as_evidence",
+      "reason": "operator-reviewed source evidence disposition",
+      "reviewed_at": "2026-05-24T00:00:00Z",
+      "runtime_authority": false,
+      "schema_version": "dip-quarantine-disposition-record/v1",
+      "source_event_id": "ticker-event-001",
+      "unblock_condition": "reviewer accepts projection as evidence-only case input",
+      "write_access": false
+    },
+    "shared_context_ref": "shared-context:trading.market_snapshot:v1:ticker-event-001"
+  },
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-case-source-evidence-panel-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

@@ -1,0 +1,23 @@
+{
+  "completed_iterations": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "percent_complete": 90,
+  "production_decision_authority": false,
+  "remaining_blockers": [
+    "external identity provider not integrated",
+    "production database not attached",
+    "distributed idempotency store not attached",
+    "runtime authority still blocked",
+    "marketplace execution still blocked"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-product-progress-report/v1",
+  "target_percent_after_pre_runtime_pilot": 90,
+  "write_access": false
+}

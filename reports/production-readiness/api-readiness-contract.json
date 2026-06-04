@@ -1,0 +1,50 @@
+{
+  "auth_boundary": {
+    "anonymous_production_access_allowed": false,
+    "live_identity_provider_observed": false,
+    "local_auth_placeholder": true
+  },
+  "error_model": {
+    "fields": [
+      "error",
+      "message",
+      "case_id",
+      "correlation_id"
+    ],
+    "schema_version": "dip-error/v1"
+  },
+  "idempotency_contract": {
+    "current_local_idempotency": "case_id_deduplication",
+    "external_idempotency_store_observed": false,
+    "required_for_commands": true
+  },
+  "openapi": "3.1.0",
+  "openapi_ref": "reports/service-foundation/openapi-contract.json",
+  "production_decision_authority": false,
+  "route_count": 12,
+  "route_groups": {
+    "case_review": [
+      "/api/v1/review-mvp",
+      "/api/v1/cases",
+      "/api/v1/cases/{case_id}",
+      "/api/v1/decisions:intake",
+      "/api/v1/cases/{case_id}:approve-review",
+      "/api/v1/cases/{case_id}:request-changes",
+      "/api/v1/cases/{case_id}:assign-reviewer",
+      "/api/v1/cases/{case_id}:mark-not-applicable"
+    ],
+    "foundation": [
+      "/health",
+      "/api/v1/operator-snapshot"
+    ],
+    "governance": [
+      "/api/v1/blocked-claims"
+    ],
+    "runtime_status": [
+      "/api/v1/runtime-authority"
+    ]
+  },
+  "runtime_authority": false,
+  "schema_version": "dip-api-readiness-contract/v1",
+  "write_access": false
+}

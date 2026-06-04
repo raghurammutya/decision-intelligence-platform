@@ -1,0 +1,75 @@
+{
+  "completed_iterations": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "contract_only": true,
+  "items": [
+    {
+      "blocked_claims": [
+        "production_durable_database_not_attached",
+        "database_migrations_not_defined",
+        "external_write_adapters_blocked"
+      ],
+      "iteration": "A",
+      "name": "service-foundation",
+      "observed": true,
+      "passed": true,
+      "ref": "reports/service-foundation/iteration-a-acceptance.json",
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "blocked_claims": [
+        "production_durable_database_not_attached",
+        "migration_evidence_missing",
+        "external_write_adapters_blocked"
+      ],
+      "iteration": "B",
+      "name": "case-review-platform",
+      "observed": true,
+      "passed": true,
+      "ref": "reports/case-review-platform/iteration-b-acceptance.json",
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "blocked_claims": [
+        "live_external_identity_provider_not_observed",
+        "live_mfa_claim_not_observed",
+        "live_external_approval_provider_not_observed",
+        "production_decision_authority_blocked"
+      ],
+      "iteration": "C",
+      "name": "governance-identity",
+      "observed": true,
+      "passed": true,
+      "ref": "reports/governance-identity/iteration-c-acceptance.json",
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "blocked_claims": [
+        "marketplace_execution_authority_blocked",
+        "runtime_invocation_blocked",
+        "certified_capability_count_zero",
+        "production_decision_execution_blocked"
+      ],
+      "iteration": "D",
+      "name": "capability-pack-registry",
+      "observed": true,
+      "passed": true,
+      "ref": "reports/capability-pack-registry/iteration-d-acceptance.json",
+      "runtime_authority": false,
+      "write_access": false
+    }
+  ],
+  "local_only": true,
+  "production_decision_authority": false,
+  "production_ready": false,
+  "runtime_authority": false,
+  "schema_version": "dip-cross-iteration-audit/v1",
+  "write_access": false
+}

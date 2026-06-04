@@ -1,0 +1,14 @@
+{
+  "container_build_contract_ready": true,
+  "container_build_executed": false,
+  "container_contract_present": true,
+  "contains_secrets": false,
+  "env_template_present": true,
+  "local_http_service_validated": true,
+  "local_run_script_present": true,
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-deployment-validation-report/v1",
+  "write_access": false
+}

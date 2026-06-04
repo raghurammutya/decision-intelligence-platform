@@ -1,0 +1,42 @@
+{
+  "accepted_count": 1,
+  "checks": [
+    {
+      "authority_leakage": false,
+      "missing_idempotency": false,
+      "missing_lineage": false,
+      "missing_privacy_tags": false,
+      "quarantined": false,
+      "schema_version_unsupported": false,
+      "source_event_id": "ticker-event-001",
+      "stale": false,
+      "valid": true
+    },
+    {
+      "authority_leakage": true,
+      "missing_idempotency": false,
+      "missing_lineage": false,
+      "missing_privacy_tags": false,
+      "quarantined": true,
+      "schema_version_unsupported": false,
+      "source_event_id": "order-event-unsafe-001",
+      "stale": false,
+      "valid": false
+    }
+  ],
+  "fail_or_quarantine_on": [
+    "stale",
+    "missing_lineage",
+    "missing_idempotency",
+    "missing_privacy_tags",
+    "authority_leakage",
+    "schema_version_unsupported"
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "quarantined_count": 1,
+  "runtime_authority": false,
+  "schema_version": "dip-source-quality-gate-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

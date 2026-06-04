@@ -1,0 +1,19 @@
+{
+  "adapter": "local_json",
+  "append_only_case_events": true,
+  "blocked_claims": [
+    "production_durable_database_not_attached",
+    "database_migrations_not_defined",
+    "external_write_adapters_blocked"
+  ],
+  "durable_database_attached": false,
+  "external_write_access": false,
+  "future_adapters": [
+    "postgres",
+    "object_store"
+  ],
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-storage-contract/v1",
+  "write_access": false
+}

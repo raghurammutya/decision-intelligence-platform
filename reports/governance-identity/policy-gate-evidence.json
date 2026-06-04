@@ -1,0 +1,32 @@
+{
+  "ai_override_allowed": false,
+  "deny_precedence": true,
+  "production_decision_authority": false,
+  "review_only_preflight": {
+    "ai_override_allowed": false,
+    "decision": "approval_required",
+    "decision_id": "iteration-c-review-only",
+    "denied_claims": [],
+    "production_decision_authority": false,
+    "runtime_authority": false,
+    "schema_version": "dip-policy-preflight/v1",
+    "write_access": false
+  },
+  "runtime_authority": false,
+  "runtime_request_preflight": {
+    "ai_override_allowed": false,
+    "decision": "denied",
+    "decision_id": "iteration-c-runtime-denied",
+    "denied_claims": [
+      "ai_approval",
+      "runtime_authority",
+      "write_access"
+    ],
+    "production_decision_authority": false,
+    "runtime_authority": false,
+    "schema_version": "dip-policy-preflight/v1",
+    "write_access": false
+  },
+  "schema_version": "dip-policy-gate-evidence/v1",
+  "write_access": false
+}

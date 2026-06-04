@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "post_intake_evidence_only": true,
+  "production_decision_authority": false,
+  "raw_payload_returned": false,
+  "routes": {
+    "GET /api/v1/source/adapters": 200,
+    "GET /api/v1/source/projections": 200,
+    "GET /api/v1/source/quarantine": 200,
+    "POST /api/v1/source/intake": 202
+  },
+  "runtime_authority": false,
+  "schema_version": "dip-source-http-routes-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

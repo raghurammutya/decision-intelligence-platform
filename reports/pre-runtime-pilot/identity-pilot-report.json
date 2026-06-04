@@ -1,0 +1,31 @@
+{
+  "actor_identity_required_for_review_actions": true,
+  "actors": [
+    {
+      "actor_id": "platform-operator",
+      "roles": [
+        "reviewer",
+        "case_investigator",
+        "auditor"
+      ]
+    },
+    {
+      "actor_id": "dip-agent",
+      "roles": [
+        "proposal_writer"
+      ]
+    }
+  ],
+  "ai_approval_allowed": false,
+  "forbidden_status": 403,
+  "identity_provider": "local_signed_operator_token_fixture",
+  "live_idp_integrated": false,
+  "passed": true,
+  "production_decision_authority": false,
+  "role_checks_enforced": true,
+  "runtime_authority": false,
+  "schema_version": "dip-identity-pilot-report/v1",
+  "tokens_are_fixture_only": true,
+  "unauthorized_status": 401,
+  "write_access": false
+}

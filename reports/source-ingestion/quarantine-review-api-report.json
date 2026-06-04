@@ -1,0 +1,28 @@
+{
+  "allowed_dispositions": [
+    "acknowledged",
+    "adapter_fix_required",
+    "source_contract_fix_required",
+    "discarded"
+  ],
+  "auto_release": false,
+  "passed": true,
+  "production_decision_authority": false,
+  "queue_count": 1,
+  "runtime_authority": false,
+  "sample_disposition": {
+    "actor": "platform-operator",
+    "auto_release": false,
+    "disposition": "adapter_fix_required",
+    "reason": "operator-reviewed source evidence disposition",
+    "reviewed_at": "2026-05-24T00:00:00Z",
+    "runtime_authority": false,
+    "schema_version": "dip-quarantine-disposition-record/v1",
+    "source_event_id": "order-event-unsafe-001",
+    "unblock_condition": "adapter must remove validation or mapping failure",
+    "write_access": false
+  },
+  "schema_version": "dip-quarantine-review-api-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

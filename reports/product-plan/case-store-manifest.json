@@ -1,0 +1,14 @@
+{
+  "append_only": true,
+  "case_id": "dip-product-plan-case-001",
+  "delete_authority": false,
+  "event_count": 3,
+  "event_hashes": [
+    "081129bb84cf2cf300fd230c720223ae6f15d51e3ed07aa7e9837a70770c72f4",
+    "60e63a6e3d915544de6e77e0e8e70ec9e61c2fd3c25dc35606762fadefdd9d26",
+    "17b8b42a76d47135e34ee2d90916d5ff3aeccd2c34f562d9c6f92bb71b9f75ab"
+  ],
+  "manifest_hash": "eceaa950d722d17b2b3bf421e0a230069c00e6d3c71854fdfa78e1f10d4eb24a",
+  "runtime_authority": false,
+  "schema_version": "dip-case-store-manifest/v1"
+}

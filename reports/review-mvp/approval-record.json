@@ -1,0 +1,14 @@
+{
+  "ai_approved": false,
+  "approval_id": "review-mvp-approval-001",
+  "approval_type": "review_evidence_only",
+  "approver_identity": "platform-operator",
+  "case_id": "review-mvp-case-001",
+  "decision": "approved_for_review_record",
+  "decision_id": "review-mvp-decision-001",
+  "executes_anything": false,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-approval-record/v1",
+  "write_access": false
+}

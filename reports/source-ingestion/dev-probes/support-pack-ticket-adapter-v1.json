@@ -1,0 +1,27 @@
+{
+  "adapter_id": "support-pack.ticket.adapter.v1",
+  "endpoint": "http://support-service.local/api/v1/ticket-state",
+  "live_call_executed": false,
+  "method": "GET",
+  "observed_status": "fixture_observed",
+  "passed": true,
+  "payload_hash": "sha256:e5bf27741b6f627083ade11b67332438973a982f5eed77daf3e8a8bb7a1bae12",
+  "production_decision_authority": false,
+  "redaction_result": [
+    "credential"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-dev-source-probe-result/v1",
+  "secrets_reported": false,
+  "spine_validation": {
+    "failures": [],
+    "production_decision_authority": false,
+    "projection_id": "support.ticket_state:v1:dev-probe:support-pack.ticket.adapter.v1",
+    "runtime_authority": false,
+    "schema_version": "dip-source-spine-validation/v1",
+    "source_event_id": "dev-probe:support-pack.ticket.adapter.v1",
+    "valid": true,
+    "write_access": false
+  },
+  "write_access": false
+}

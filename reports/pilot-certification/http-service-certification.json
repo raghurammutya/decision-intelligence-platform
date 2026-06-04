@@ -1,0 +1,16 @@
+{
+  "audit_export_status": 200,
+  "base_url": "http://127.0.0.1:42255",
+  "health_status": 200,
+  "idempotent_replay_observed": true,
+  "intake_status": 202,
+  "openapi_generated_from_route_registry": true,
+  "passed": true,
+  "production_decision_authority": false,
+  "readiness_status": 200,
+  "runtime_authority": false,
+  "schema_version": "dip-http-service-certification/v1",
+  "service_observed": true,
+  "ui_status": 200,
+  "write_access": false
+}

@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "compatible": true,
+      "missing_capabilities": [],
+      "product_pack_id": "support-decision-review-pack"
+    },
+    {
+      "compatible": true,
+      "missing_capabilities": [],
+      "product_pack_id": "future-ml-trading-decision-pack"
+    }
+  ],
+  "compatible": true,
+  "failures": [],
+  "marketplace_execution_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-capability-compatibility-report/v1",
+  "write_access": false
+}

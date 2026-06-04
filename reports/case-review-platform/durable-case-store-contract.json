@@ -1,0 +1,19 @@
+{
+  "adapter": "local_json_append_only",
+  "append_only": true,
+  "blocked_claims": [
+    "production_durable_database_not_attached",
+    "migration_evidence_missing",
+    "external_write_adapters_blocked"
+  ],
+  "case_id": "local-intake-case-001",
+  "delete_authority": false,
+  "event_count": 6,
+  "future_backend": "postgres_or_object_store",
+  "manifest_hash": "dc069fd0db3aab261bd59077a66cd3350b13d3eee4343ee41815249f4f994020",
+  "mutation_authority": false,
+  "production_database_attached": false,
+  "runtime_authority": false,
+  "schema_version": "dip-durable-case-store-contract/v1",
+  "write_access": false
+}

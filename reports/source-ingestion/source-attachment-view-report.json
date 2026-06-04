@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-attachment-view-report/v1",
+  "service_id": "source-ingestion-service",
+  "view": {
+    "attachment_decision": "allow_case_attachment",
+    "freshness_state": "fresh",
+    "lineage": {
+      "adapter_version": "1.0.0",
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "schema_version": "trading.market_snapshot/v1",
+      "source_payload_hash": "sha256:cfb338295dc6d04bf292508b4779201053359990caeb730b26eb19930bf3b0ce",
+      "source_registry_ref": "reports/source-ingestion/source-registry.json"
+    },
+    "policy_gate": {
+      "checks": {
+        "adapter_certified": true,
+        "lineage_complete": true,
+        "no_authority_leakage": true,
+        "privacy_tags_complete": true,
+        "projection_fresh": true,
+        "schema_supported": true,
+        "spine_valid": true
+      },
+      "decision": "allow_case_attachment",
+      "freshness": {
+        "age_seconds": 0,
+        "freshness_state": "fresh",
+        "freshness_window_seconds": 30,
+        "production_decision_authority": false,
+        "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+        "required_action": "allow",
+        "runtime_authority": false,
+        "schema_version": "dip-source-freshness-evaluation/v1",
+        "source_event_id": "ticker-event-001",
+        "ttl_seconds": 60,
+        "write_access": false
+      },
+      "production_decision_authority": false,
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "runtime_authority": false,
+      "schema_version": "dip-source-policy-gate-result/v1",
+      "source_event_id": "ticker-event-001",
+      "unblock_conditions": [],
+      "write_access": false
+    },
+    "projection_summary": {
+      "payload_hash": "sha256:cfb338295dc6d04bf292508b4779201053359990caeb730b26eb19930bf3b0ce",
+      "product_pack": "trading-pack",
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "raw_payload_returned": false,
+      "runtime_authority": false,
+      "schema_version": "trading.market_snapshot/v1",
+      "source_event_id": "ticker-event-001",
+      "source_service": "ticker_service",
+      "write_access": false
+    },
+    "raw_payload_returned": false,
+    "redaction_result": [],
+    "why_allowed_or_denied": []
+  },
+  "write_access": false
+}

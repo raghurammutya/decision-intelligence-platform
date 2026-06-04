@@ -1,0 +1,10 @@
+{
+  "entry_count": 2,
+  "passed": true,
+  "production_decision_authority": false,
+  "replay_pack_ref": "reports/source-ingestion/source-replay-pack.json",
+  "runtime_authority": false,
+  "schema_version": "dip-source-replay-pack-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

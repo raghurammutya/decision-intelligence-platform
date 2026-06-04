@@ -1,0 +1,18 @@
+{
+  "configured_urls_allowed": true,
+  "live_probe_executed": false,
+  "observed_http_status": "fixture_observed",
+  "passed": true,
+  "payload_hash": "sha256:fixture-dev-rest-probe",
+  "production_decision_authority": false,
+  "redaction_result": [
+    "api_key"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-dev-rest-probe-harness-report/v1",
+  "secrets_allowed": false,
+  "service_id": "source-ingestion-service",
+  "spine_envelope_ref": "reports/source-ingestion/source-spine-envelope-sample.json",
+  "validation": "valid",
+  "write_access": false
+}

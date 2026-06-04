@@ -1,0 +1,49 @@
+{
+  "expired_reviews_auto_approve": false,
+  "items": [
+    {
+      "auto_approved": false,
+      "case_id": "local-intake-case-001",
+      "required_action": "none",
+      "severity": "medium",
+      "sla_status": "complete",
+      "state": "review_approved"
+    },
+    {
+      "auto_approved": false,
+      "case_id": "review-case-002",
+      "required_action": "resolve_blocked_claims",
+      "severity": "authority",
+      "sla_status": "blocked",
+      "state": "blocked"
+    },
+    {
+      "auto_approved": false,
+      "case_id": "review-case-003",
+      "required_action": "update_decision_spec",
+      "severity": "governance",
+      "sla_status": "due",
+      "state": "changes_requested"
+    },
+    {
+      "auto_approved": false,
+      "case_id": "review-case-004",
+      "required_action": "complete_review",
+      "severity": "medium",
+      "sla_status": "due",
+      "state": "review_required"
+    },
+    {
+      "auto_approved": false,
+      "case_id": "review-case-005",
+      "required_action": "reopen_or_close_review",
+      "severity": "operational",
+      "sla_status": "expired",
+      "state": "expired"
+    }
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-review-sla-report/v1",
+  "stale_or_blocked_count": 4,
+  "write_access": false
+}

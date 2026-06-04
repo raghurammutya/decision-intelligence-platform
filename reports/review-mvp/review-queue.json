@@ -1,0 +1,23 @@
+{
+  "automated_approval": false,
+  "items": [
+    {
+      "automated_approval": false,
+      "blocked_claims": [
+        "runtime_authority",
+        "write_access",
+        "production_decision_authority",
+        "ai_approval"
+      ],
+      "case_id": "review-mvp-case-001",
+      "changed_outcome_count": 3,
+      "decision_id": "review-mvp-decision-001",
+      "preflight_decision": "approval_required",
+      "queue_id": "review-mvp-queue-001",
+      "runtime_authority": false,
+      "schema_version": "dip-review-queue-item/v1",
+      "state": "approval_required",
+      "write_access": false
+    }
+  ]
+}

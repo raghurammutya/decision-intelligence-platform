@@ -1,0 +1,49 @@
+{
+  "count": 4,
+  "items": [
+    {
+      "can_self_unblock": false,
+      "claim": "ai_approval",
+      "reason": "AI may propose but cannot approve its own output.",
+      "required_action": "provide_required_evidence",
+      "runtime_authority": false,
+      "severity": "governance",
+      "unblock_condition": "Do not unblock as autonomous approval; require human reviewer identity, rationale, timestamp, and approval evidence.",
+      "workflow_state": "blocked"
+    },
+    {
+      "can_self_unblock": false,
+      "claim": "production_decision_authority",
+      "reason": "Production authority requires certified governance and release controls.",
+      "required_action": "provide_required_evidence",
+      "runtime_authority": false,
+      "severity": "certification",
+      "unblock_condition": "Complete release certification, external approval integration, live identity evidence, and production case-store readiness.",
+      "workflow_state": "blocked"
+    },
+    {
+      "can_self_unblock": false,
+      "claim": "runtime_authority",
+      "reason": "Runtime execution is outside the pre-runtime review wedge.",
+      "required_action": "provide_required_evidence",
+      "runtime_authority": false,
+      "severity": "authority",
+      "unblock_condition": "Add governed runtime admission, deterministic replay evidence, rollback evidence, and explicit production approval.",
+      "workflow_state": "blocked"
+    },
+    {
+      "can_self_unblock": false,
+      "claim": "write_access",
+      "reason": "Write-capable adapters are blocked until side-effect controls exist.",
+      "required_action": "provide_required_evidence",
+      "runtime_authority": false,
+      "severity": "security",
+      "unblock_condition": "Provide adapter isolation, mutation audit, policy allowlist, and reviewer-approved side-effect tests.",
+      "workflow_state": "blocked"
+    }
+  ],
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-blocked-claim-workflow/v1",
+  "write_access": false
+}

@@ -1,0 +1,27 @@
+{
+  "attempts": [
+    {
+      "attempt_id": "local-intake-case-001-replay-001",
+      "case_id": "local-intake-case-001",
+      "executes_anything": false,
+      "runtime_authority": false,
+      "state": "replay_requested"
+    },
+    {
+      "attempt_id": "local-intake-case-001-replay-002",
+      "case_id": "local-intake-case-001",
+      "deterministic_runtime_replay_enabled": false,
+      "executes_anything": false,
+      "runtime_authority": false,
+      "state": "replay_blocked"
+    }
+  ],
+  "case_id": "local-intake-case-001",
+  "deterministic_runtime_replay_enabled": false,
+  "executes_anything": false,
+  "final_state": "replay_blocked",
+  "runtime_authority": false,
+  "schema_version": "dip-replay-attempt-record/v1",
+  "side_effects_executed": false,
+  "write_access": false
+}

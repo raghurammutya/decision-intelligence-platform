@@ -1,0 +1,21 @@
+{
+  "highest_priority_score": 120,
+  "items": [
+    {
+      "priority_reasons": [
+        "authority_leakage",
+        "review_backlog_item"
+      ],
+      "priority_score": 120,
+      "product_pack": "trading-pack",
+      "source_adapter": "trading-pack.order.adapter.v1",
+      "source_event_id": "order-event-unsafe-001"
+    }
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-review-backlog-prioritization-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

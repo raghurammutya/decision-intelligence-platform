@@ -1,0 +1,60 @@
+{
+  "certifications": [
+    {
+      "adapter_id": "trading-pack.ticker.adapter.v1",
+      "authority_denied": true,
+      "freshness_policy_valid": true,
+      "passed": true,
+      "production_decision_authority": false,
+      "quarantine_path_valid": true,
+      "redaction_valid": true,
+      "runtime_authority": false,
+      "schema_version": "dip-adapter-certification-result/v1",
+      "source_contract_valid": true,
+      "write_access": false
+    },
+    {
+      "adapter_id": "trading-pack.order.adapter.v1",
+      "authority_denied": true,
+      "freshness_policy_valid": true,
+      "passed": true,
+      "production_decision_authority": false,
+      "quarantine_path_valid": true,
+      "redaction_valid": true,
+      "runtime_authority": false,
+      "schema_version": "dip-adapter-certification-result/v1",
+      "source_contract_valid": true,
+      "write_access": false
+    },
+    {
+      "adapter_id": "support-pack.ticket.adapter.v1",
+      "authority_denied": true,
+      "freshness_policy_valid": true,
+      "passed": true,
+      "production_decision_authority": false,
+      "quarantine_path_valid": true,
+      "redaction_valid": true,
+      "runtime_authority": false,
+      "schema_version": "dip-adapter-certification-result/v1",
+      "source_contract_valid": true,
+      "write_access": false
+    }
+  ],
+  "implemented_adapters": [
+    "trading-pack.ticker.adapter.v1",
+    "trading-pack.order.adapter.v1",
+    "support-pack.ticket.adapter.v1"
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "required_methods": [
+    "source_contract",
+    "map_raw_to_projection",
+    "redact_sensitive_fields",
+    "freshness_policy"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-adapter-interface-implementation-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

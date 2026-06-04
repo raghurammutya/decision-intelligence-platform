@@ -1,0 +1,57 @@
+{
+  "attachment": {
+    "case_id": "source-ingestion-adoption-case-001",
+    "evidence_id": "source-evidence:source-ingestion-adoption-case-001:ticker-event-001",
+    "lineage": {
+      "case_id": "source-ingestion-adoption-case-001",
+      "evidence_id": "source-evidence:source-ingestion-adoption-case-001:ticker-event-001",
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "source_event": "ticker-event-001"
+    },
+    "payload_hash": "sha256:cfb338295dc6d04bf292508b4779201053359990caeb730b26eb19930bf3b0ce",
+    "policy_gate": {
+      "checks": {
+        "adapter_certified": true,
+        "lineage_complete": true,
+        "no_authority_leakage": true,
+        "privacy_tags_complete": true,
+        "projection_fresh": true,
+        "schema_supported": true,
+        "spine_valid": true
+      },
+      "decision": "allow_case_attachment",
+      "freshness": {
+        "age_seconds": 0,
+        "freshness_state": "fresh",
+        "freshness_window_seconds": 30,
+        "production_decision_authority": false,
+        "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+        "required_action": "allow",
+        "runtime_authority": false,
+        "schema_version": "dip-source-freshness-evaluation/v1",
+        "source_event_id": "ticker-event-001",
+        "ttl_seconds": 60,
+        "write_access": false
+      },
+      "production_decision_authority": false,
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "runtime_authority": false,
+      "schema_version": "dip-source-policy-gate-result/v1",
+      "source_event_id": "ticker-event-001",
+      "unblock_conditions": [],
+      "write_access": false
+    },
+    "production_decision_authority": false,
+    "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+    "runtime_authority": false,
+    "schema_version": "dip-source-case-attachment/v1",
+    "source_event_id": "ticker-event-001",
+    "write_access": false
+  },
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-case-attachment-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

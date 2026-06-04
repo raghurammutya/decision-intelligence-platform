@@ -1,0 +1,24 @@
+{
+  "auto_release_from_quarantine": false,
+  "items": [
+    {
+      "blocked_authority": [
+        "execution_authority"
+      ],
+      "reason": [
+        "blocked authority must be false: execution_authority"
+      ],
+      "remediation_guidance": "Remove blocked authority claims and re-ingest through the source spine envelope.",
+      "reviewer_disposition": "pending_review",
+      "source_adapter": "trading-pack.order.adapter.v1",
+      "source_event_id": "order-event-unsafe-001"
+    }
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "queue_id": "source-quarantine-review-001",
+  "runtime_authority": false,
+  "schema_version": "dip-quarantine-review-workflow/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

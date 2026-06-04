@@ -1,0 +1,25 @@
+{
+  "allowed_actions": [
+    "approve-review",
+    "assign-reviewer",
+    "mark-not-applicable",
+    "request-changes"
+  ],
+  "append_only": true,
+  "executes_anything": false,
+  "external_write_performed": false,
+  "internal_evidence_actions": [
+    "expire-review"
+  ],
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-review-action-contract/v1",
+  "states": [
+    "review_required",
+    "changes_requested",
+    "approved_for_record",
+    "blocked",
+    "expired"
+  ],
+  "write_access": false
+}

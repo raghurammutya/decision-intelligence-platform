@@ -1,0 +1,20 @@
+{
+  "certification_state": "pilot_certified_pre_runtime",
+  "failures": [],
+  "marketplace_execution_authority": false,
+  "passed": true,
+  "percent_complete": 100,
+  "production_authoritative": false,
+  "production_decision_authority": false,
+  "production_shaped": true,
+  "remaining_blockers": [
+    "production IdP integration",
+    "live Postgres connection",
+    "container build execution in CI",
+    "runtime authority gates",
+    "marketplace execution isolation"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-100-percent-acceptance/v1",
+  "write_access": false
+}

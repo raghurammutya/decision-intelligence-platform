@@ -1,0 +1,7 @@
+{
+  "credential": "fixture-credential-must-not-leak",
+  "observed_at": "2026-05-24T00:00:00Z",
+  "priority": "medium",
+  "status": "open",
+  "ticket_id": "ticket-dev-001"
+}

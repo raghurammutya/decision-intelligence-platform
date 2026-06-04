@@ -1,0 +1,13 @@
+{
+  "approval_impact": "approval_required",
+  "capability_dependency_impact": "unchanged",
+  "changed_outcome_count": 3,
+  "cost_impact": "not_estimated_pre_runtime",
+  "decision_id": "local-intake-decision-001",
+  "policy_impact": "approval_required",
+  "risk_changed": false,
+  "runtime_authority": false,
+  "schema_version": "dip-decision-diff-summary/v1",
+  "side_effects_executed": false,
+  "write_access": false
+}

@@ -1,0 +1,26 @@
+{
+  "api_integration_tests_ready": true,
+  "audit_export_ready": true,
+  "deployment_pilot_ready": true,
+  "durable_storage_pilot_ready": true,
+  "failures": [],
+  "hardening_ready": true,
+  "identity_pilot_ready": true,
+  "iteration": "F-pre-runtime-pilot-platform",
+  "marketplace_execution_authority": false,
+  "operator_ui_ready": true,
+  "passed": true,
+  "percent_complete": 90,
+  "production_decision_authority": false,
+  "real_service_runtime_ready": true,
+  "remaining_blockers": [
+    "external identity provider not integrated",
+    "production database not attached",
+    "distributed idempotency store not attached",
+    "runtime authority still blocked",
+    "marketplace execution still blocked"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-pre-runtime-pilot-acceptance/v1",
+  "write_access": false
+}

@@ -1,0 +1,36 @@
+{
+  "gates": [
+    {
+      "gate": "release_candidate",
+      "passed": true
+    },
+    {
+      "gate": "pilot_certified",
+      "passed": true
+    },
+    {
+      "gate": "production_blocked",
+      "passed": true
+    },
+    {
+      "gate": "runtime_blocked",
+      "passed": true
+    },
+    {
+      "gate": "marketplace_execution_blocked",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "production_promotion_allowed": false,
+  "promotion_allowed_to": [
+    "local",
+    "dev_pilot"
+  ],
+  "release_state": "pilot_certified",
+  "runtime_authority": false,
+  "runtime_authority_allowed": false,
+  "schema_version": "dip-release-certification-pack/v1",
+  "write_access": false
+}

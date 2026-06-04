@@ -1,0 +1,27 @@
+{
+  "adapter_id": "trading-pack.order.adapter.v1",
+  "endpoint": "http://order-service.local/api/v1/order-state",
+  "live_call_executed": false,
+  "method": "GET",
+  "observed_status": "fixture_observed",
+  "passed": true,
+  "payload_hash": "sha256:41f1b42b3953669c2606a88f198a5e1a180874785d87a5dc6bf91f3110c259d2",
+  "production_decision_authority": false,
+  "redaction_result": [
+    "authorization"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-dev-source-probe-result/v1",
+  "secrets_reported": false,
+  "spine_validation": {
+    "failures": [],
+    "production_decision_authority": false,
+    "projection_id": "trading.order_state:v1:dev-probe:trading-pack.order.adapter.v1",
+    "runtime_authority": false,
+    "schema_version": "dip-source-spine-validation/v1",
+    "source_event_id": "dev-probe:trading-pack.order.adapter.v1",
+    "valid": true,
+    "write_access": false
+  },
+  "write_access": false
+}

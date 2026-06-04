@@ -1,0 +1,25 @@
+{
+  "changed_outcome_count": 3,
+  "changed_outcomes": [
+    {
+      "case_id": "case-high-risk",
+      "from_result": "manual_review",
+      "to_result": "review_required"
+    },
+    {
+      "case_id": "case-low-risk",
+      "from_result": "manual_review",
+      "to_result": "review_required"
+    },
+    {
+      "case_id": "case-medium-risk",
+      "from_result": "manual_review",
+      "to_result": "review_required"
+    }
+  ],
+  "decision_id": "review-mvp-decision-001",
+  "runtime_authority": false,
+  "schema_version": "dip-decision-diff/v1",
+  "side_effects_executed": false,
+  "write_access": false
+}

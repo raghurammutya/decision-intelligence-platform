@@ -1,0 +1,9 @@
+{
+  "acceptance_ref": "iteration-e-acceptance.json",
+  "production_decision_authority": false,
+  "ready_for_pre_runtime_pilot": true,
+  "ready_for_production_runtime": false,
+  "runtime_authority": false,
+  "schema_version": "dip-production-readiness-without-runtime-authority/v1",
+  "write_access": false
+}

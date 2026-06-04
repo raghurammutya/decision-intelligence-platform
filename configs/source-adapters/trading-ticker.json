@@ -1,0 +1,29 @@
+{
+  "adapter_id": "trading-pack.ticker.adapter.v1",
+  "dev_probe_live_call_default": false,
+  "endpoint": "http://ticker-service.local/api/v1/market-snapshot",
+  "fixture": "trading-ticker-snapshot.json",
+  "freshness_window_seconds": 30,
+  "method": "GET",
+  "product_pack": "trading-pack",
+  "production_decision_authority": false,
+  "projection_schema": "trading.market_snapshot/v1",
+  "redaction_policy": {
+    "remove_fields_containing": [
+      "secret",
+      "token",
+      "password",
+      "credential",
+      "api_key",
+      "authorization"
+    ],
+    "report_removed_field_names_only": true
+  },
+  "runtime_authority": false,
+  "schema_version": "dip-source-adapter-config/v1",
+  "secrets_in_config": false,
+  "source_operation": "read_market_snapshot",
+  "source_service": "ticker_service",
+  "ttl_seconds": 60,
+  "write_access": false
+}

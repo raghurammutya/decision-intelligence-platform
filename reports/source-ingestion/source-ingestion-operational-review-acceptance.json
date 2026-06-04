@@ -1,0 +1,13 @@
+{
+  "failures": [],
+  "passed": true,
+  "production_decision_authority": false,
+  "quality_scoring_ready": true,
+  "runtime_authority": false,
+  "schema_version": "dip-source-ingestion-operational-review-acceptance/v1",
+  "service_id": "source-ingestion-service",
+  "shared_context_bridge_ready": true,
+  "source_attachment_ux_ready": true,
+  "source_review_workflow_ready": true,
+  "write_access": false
+}

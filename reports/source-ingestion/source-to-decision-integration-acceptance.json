@@ -1,0 +1,11 @@
+{
+  "failures": [],
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-to-decision-integration-acceptance/v1",
+  "service_id": "source-ingestion-service",
+  "source_evidence_decision_review_ready": true,
+  "source_ingestion_pre_runtime_complete": true,
+  "write_access": false
+}

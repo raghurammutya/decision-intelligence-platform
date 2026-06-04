@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "claim": "ai_approval",
+      "reason": "AI may propose but cannot approve its own output.",
+      "required_evidence": [
+        "human-reviewer-identity",
+        "approval-rationale",
+        "approval-timestamp",
+        "approval-record"
+      ],
+      "severity": "governance",
+      "unblock_condition": "Do not unblock as autonomous approval; require human reviewer identity, rationale, timestamp, and approval evidence."
+    },
+    {
+      "claim": "production_decision_authority",
+      "reason": "Production authority requires certified governance and release controls.",
+      "required_evidence": [
+        "release-certification",
+        "external-approval",
+        "live-identity",
+        "production-case-store"
+      ],
+      "severity": "certification",
+      "unblock_condition": "Complete release certification, external approval integration, live identity evidence, and production case-store readiness."
+    },
+    {
+      "claim": "runtime_authority",
+      "reason": "Runtime execution is outside the pre-runtime review wedge.",
+      "required_evidence": [
+        "runtime-authority-gate-contract",
+        "replay-verification",
+        "rollback-plan",
+        "release-approval"
+      ],
+      "severity": "authority",
+      "unblock_condition": "Add governed runtime admission, deterministic replay evidence, rollback evidence, and explicit production approval."
+    },
+    {
+      "claim": "write_access",
+      "reason": "Write-capable adapters are blocked until side-effect controls exist.",
+      "required_evidence": [
+        "adapter-isolation",
+        "mutation-audit",
+        "policy-allowlist",
+        "side-effect-test-pack"
+      ],
+      "severity": "security",
+      "unblock_condition": "Provide adapter isolation, mutation audit, policy allowlist, and reviewer-approved side-effect tests."
+    }
+  ],
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-blocked-claim-unblock-report/v1",
+  "write_access": false
+}

@@ -1,0 +1,25 @@
+{
+  "adapter_interface": [
+    "map_raw_to_projection",
+    "source_contract",
+    "redact_sensitive_fields",
+    "freshness_policy",
+    "authority_policy",
+    "lineage_policy"
+  ],
+  "authority_can_be_granted_by_adapter": false,
+  "dip_owned_governance_envelope": true,
+  "pack_owned_mapping": true,
+  "passed": true,
+  "production_decision_authority": false,
+  "raw_payload_storage_default": "disabled",
+  "runtime_authority": false,
+  "sample_adapters": [
+    "trading-pack.ticker.adapter.v1",
+    "trading-pack.order.adapter.v1",
+    "support-pack.ticket.adapter.v1"
+  ],
+  "schema_version": "dip-source-adapter-sdk-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

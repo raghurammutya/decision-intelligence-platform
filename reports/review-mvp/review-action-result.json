@@ -1,0 +1,13 @@
+{
+  "action": "expire-review",
+  "ai_approved": false,
+  "case_id": "review-case-005",
+  "decision": "expire-review_recorded",
+  "executes_anything": false,
+  "external_write_performed": false,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-review-action-result/v1",
+  "state": "expired",
+  "write_access": false
+}

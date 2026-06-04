@@ -1,0 +1,21 @@
+{
+  "approval_boundary_ready": true,
+  "audit_export_ready": true,
+  "authority_grants_ready": true,
+  "blocked_claim_workflow_ready": true,
+  "blocked_claims": [
+    "live_external_identity_provider_not_observed",
+    "live_mfa_claim_not_observed",
+    "live_external_approval_provider_not_observed",
+    "production_decision_authority_blocked"
+  ],
+  "failures": [],
+  "identity_contract_ready": true,
+  "iteration": "C-governance-and-identity",
+  "passed": true,
+  "policy_gates_ready": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-iteration-c-acceptance/v1",
+  "write_access": false
+}

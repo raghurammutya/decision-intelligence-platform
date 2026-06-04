@@ -1,0 +1,27 @@
+{
+  "adapter_id": "trading-pack.ticker.adapter.v1",
+  "endpoint": "http://ticker-service.local/api/v1/market-snapshot",
+  "live_call_executed": false,
+  "method": "GET",
+  "observed_status": "fixture_observed",
+  "passed": true,
+  "payload_hash": "sha256:e3533b36004ec8477b07e5c3462b71d5ec671f61cccab1c7a032b445a3ae8406",
+  "production_decision_authority": false,
+  "redaction_result": [
+    "api_key"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-dev-source-probe-result/v1",
+  "secrets_reported": false,
+  "spine_validation": {
+    "failures": [],
+    "production_decision_authority": false,
+    "projection_id": "trading.market_snapshot:v1:dev-probe:trading-pack.ticker.adapter.v1",
+    "runtime_authority": false,
+    "schema_version": "dip-source-spine-validation/v1",
+    "source_event_id": "dev-probe:trading-pack.ticker.adapter.v1",
+    "valid": true,
+    "write_access": false
+  },
+  "write_access": false
+}

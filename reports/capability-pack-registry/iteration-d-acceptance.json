@@ -1,0 +1,21 @@
+{
+  "blocked_claims": [
+    "marketplace_execution_authority_blocked",
+    "runtime_invocation_blocked",
+    "certified_capability_count_zero",
+    "production_decision_execution_blocked"
+  ],
+  "capability_registry_ready": true,
+  "certification_states_ready": true,
+  "compatibility_checks_ready": true,
+  "failures": [],
+  "iteration": "D-capability-and-pack-registry",
+  "marketplace_execution_authority": false,
+  "passed": true,
+  "product_pack_contracts_ready": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-iteration-d-acceptance/v1",
+  "version_graph_ready": true,
+  "write_access": false
+}

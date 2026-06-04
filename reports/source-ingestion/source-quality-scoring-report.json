@@ -1,0 +1,70 @@
+{
+  "blocked_count": 1,
+  "passed": true,
+  "production_decision_authority": false,
+  "review_required_count": 0,
+  "runtime_authority": false,
+  "schema_version": "dip-source-quality-scoring-report/v1",
+  "scores": [
+    {
+      "max_score": 100,
+      "production_decision_authority": false,
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "quality_band": "trusted",
+      "runtime_authority": false,
+      "schema_version": "dip-source-quality-score/v1",
+      "score": 100,
+      "score_parts": {
+        "authority_safety": 15,
+        "completeness": 20,
+        "freshness": 20,
+        "lineage": 10,
+        "privacy_tags": 15,
+        "schema_support": 20
+      },
+      "source_event_id": "ticker-event-001",
+      "write_access": false
+    },
+    {
+      "max_score": 100,
+      "production_decision_authority": false,
+      "projection_id": "support.ticket_state:v1:ticket-http-001",
+      "quality_band": "trusted",
+      "runtime_authority": false,
+      "schema_version": "dip-source-quality-score/v1",
+      "score": 100,
+      "score_parts": {
+        "authority_safety": 15,
+        "completeness": 20,
+        "freshness": 20,
+        "lineage": 10,
+        "privacy_tags": 15,
+        "schema_support": 20
+      },
+      "source_event_id": "ticket-http-001",
+      "write_access": false
+    },
+    {
+      "max_score": 100,
+      "production_decision_authority": false,
+      "projection_id": "trading.order_state:v1:order-event-unsafe-001",
+      "quality_band": "blocked",
+      "runtime_authority": false,
+      "schema_version": "dip-source-quality-score/v1",
+      "score": 85,
+      "score_parts": {
+        "authority_safety": 0,
+        "completeness": 20,
+        "freshness": 20,
+        "lineage": 10,
+        "privacy_tags": 15,
+        "schema_support": 20
+      },
+      "source_event_id": "order-event-unsafe-001",
+      "write_access": false
+    }
+  ],
+  "service_id": "source-ingestion-service",
+  "trusted_count": 2,
+  "write_access": false
+}

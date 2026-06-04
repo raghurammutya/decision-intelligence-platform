@@ -1,0 +1,52 @@
+{
+  "evaluations": [
+    {
+      "age_seconds": 0,
+      "freshness_state": "fresh",
+      "freshness_window_seconds": 30,
+      "production_decision_authority": false,
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "required_action": "allow",
+      "runtime_authority": false,
+      "schema_version": "dip-source-freshness-evaluation/v1",
+      "source_event_id": "ticker-event-001",
+      "ttl_seconds": 60,
+      "write_access": false
+    },
+    {
+      "age_seconds": 0,
+      "freshness_state": "fresh",
+      "freshness_window_seconds": 300,
+      "production_decision_authority": false,
+      "projection_id": "support.ticket_state:v1:ticket-http-001",
+      "required_action": "allow",
+      "runtime_authority": false,
+      "schema_version": "dip-source-freshness-evaluation/v1",
+      "source_event_id": "ticket-http-001",
+      "ttl_seconds": 900,
+      "write_access": false
+    },
+    {
+      "age_seconds": 901,
+      "freshness_state": "expired",
+      "freshness_window_seconds": 300,
+      "production_decision_authority": false,
+      "projection_id": "support.ticket_state:v1:ticket-expired-001",
+      "required_action": "quarantine",
+      "runtime_authority": false,
+      "schema_version": "dip-source-freshness-evaluation/v1",
+      "source_event_id": "ticket-expired-001",
+      "ttl_seconds": 900,
+      "write_access": false
+    }
+  ],
+  "fresh_count": 2,
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-freshness-monitor-report/v1",
+  "service_id": "source-ingestion-service",
+  "stale_or_expired_action": "review_or_quarantine_before_case_attachment",
+  "stale_or_expired_count": 1,
+  "write_access": false
+}

@@ -1,0 +1,19 @@
+{
+  "controls": {
+    "actor_required_for_review": true,
+    "ai_approval_blocked": true,
+    "correlation_ids_required": true,
+    "persistent_idempotency_schema_ready": true,
+    "rate_limit_contract_ready": true,
+    "request_audit_log_schema_ready": true,
+    "role_checks_enforced": true,
+    "runtime_authority_blocked": true,
+    "size_limits_enforced": true,
+    "structured_errors_required": true
+  },
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-security-hardening-report/v1",
+  "write_access": false
+}

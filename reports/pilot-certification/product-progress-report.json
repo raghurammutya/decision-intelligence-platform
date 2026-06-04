@@ -1,0 +1,24 @@
+{
+  "completed_iterations": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ],
+  "percent_complete": 100,
+  "production_decision_authority": false,
+  "remaining_blockers": [
+    "production IdP integration",
+    "live Postgres connection",
+    "container build execution in CI",
+    "runtime authority gates",
+    "marketplace execution isolation"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-product-progress-report/v1",
+  "target_percent_after_pilot_certification": 100,
+  "write_access": false
+}

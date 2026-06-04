@@ -1,0 +1,17 @@
+{
+  "ai_approval_allowed": false,
+  "ai_identity": "dip-agent",
+  "ai_identity_excluded_from_approval_roles": true,
+  "approval_identity_bound_to_subject": true,
+  "approval_roles": [
+    "reviewer",
+    "case_investigator"
+  ],
+  "approval_subject": "platform-operator",
+  "external_identity_provider_observed": false,
+  "live_mfa_claim_observed": false,
+  "requester_self_approval_allowed": false,
+  "runtime_authority": false,
+  "schema_version": "dip-approval-identity-contract/v1",
+  "write_access": false
+}

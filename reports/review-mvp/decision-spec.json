@@ -1,0 +1,25 @@
+{
+  "approval": {
+    "approval_type": "review_only",
+    "required": true
+  },
+  "capability_refs": [
+    "policy-config-service@0.1.0-pre",
+    "simulation-service@0.1.0-pre",
+    "review-workflow-service@0.1.0-pre"
+  ],
+  "decision_id": "review-mvp-decision-001",
+  "inputs": {
+    "case_id": "review-mvp-case-001",
+    "source": "fixture"
+  },
+  "intent": "Route a proposed product decision through governed review before any runtime use.",
+  "owner": "platform-operator",
+  "production_decision_authority": false,
+  "requested_authority": [
+    "proposal_authority",
+    "simulation_authority"
+  ],
+  "risk": "medium",
+  "runtime_authority": false
+}
