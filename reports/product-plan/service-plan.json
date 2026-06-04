@@ -1,0 +1,222 @@
+{
+  "evidence_source": "edi_guided_autopilot",
+  "parallel_lanes": [
+    "capability_metadata",
+    "case_evidence",
+    "cost_evidence",
+    "foundation_metadata",
+    "gateway_read_model",
+    "human_workflow",
+    "realtime_notifications",
+    "shared_context",
+    "simulation",
+    "source_projection"
+  ],
+  "plan_id": "standalone-dip-product-plan-2026-05-24",
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-product-plan/v1",
+  "serial_steps": [
+    "lock_ml_evidence",
+    "standalone_repo_skeleton",
+    "core_schema_primitives",
+    "fixture_backed_product_api",
+    "append_only_case_evidence_store",
+    "operator_dashboard",
+    "acceptance_gates",
+    "ml_adoption_adapter_plan"
+  ],
+  "services": [
+    {
+      "blocked_authority": [
+        "approval_authority",
+        "mutation_authority",
+        "secret_authority",
+        "runtime_authority"
+      ],
+      "first_surface": [
+        "actor_context_read",
+        "approval_scope_read",
+        "identity_evidence_projection"
+      ],
+      "inspired_by": "ML user_service",
+      "layer": "foundation",
+      "parallel_lane": "foundation_metadata",
+      "purpose": "Identity, role, actor, and approval-scope evidence.",
+      "service_id": "identity-evidence-service"
+    },
+    {
+      "blocked_authority": [
+        "policy_mutation_authority",
+        "secret_authority",
+        "runtime_authority"
+      ],
+      "first_surface": [
+        "policy_bundle_read",
+        "config_version_read",
+        "evidence_freshness_read"
+      ],
+      "inspired_by": "ML config_service",
+      "layer": "foundation",
+      "parallel_lane": "foundation_metadata",
+      "purpose": "Versioned policy, config, environment, and freshness evidence.",
+      "service_id": "policy-config-service"
+    },
+    {
+      "blocked_authority": [
+        "marketplace_execution_authority",
+        "untrusted_runtime_authority",
+        "write_access"
+      ],
+      "first_surface": [
+        "capability_metadata_read",
+        "capability_version_graph_read",
+        "trust_class_read"
+      ],
+      "inspired_by": "ML marketplace_service",
+      "layer": "capability",
+      "parallel_lane": "capability_metadata",
+      "purpose": "Governed capability metadata, versions, trust class, and compatibility evidence.",
+      "service_id": "capability-registry-service"
+    },
+    {
+      "blocked_authority": [
+        "delete_authority",
+        "mutable_history_authority",
+        "runtime_authority"
+      ],
+      "first_surface": [
+        "append_case_event",
+        "read_case_timeline",
+        "export_replay_pack"
+      ],
+      "inspired_by": "DIP evidence fixtures",
+      "layer": "trust",
+      "parallel_lane": "case_evidence",
+      "purpose": "Append-only case records, evidence events, manifests, and replay packs.",
+      "service_id": "case-evidence-service"
+    },
+    {
+      "blocked_authority": [
+        "automated_approval",
+        "message_as_truth",
+        "runtime_authority"
+      ],
+      "first_surface": [
+        "review_queue_read",
+        "approval_task_projection",
+        "escalation_notification_evidence"
+      ],
+      "inspired_by": "ML calendar/comms/message/alert patterns",
+      "layer": "human_workflow",
+      "parallel_lane": "human_workflow",
+      "purpose": "Review queues, approval workflows, schedules, alerts, messages, and escalation evidence.",
+      "service_id": "review-workflow-service"
+    },
+    {
+      "blocked_authority": [
+        "direct_database_access",
+        "implicit_data_inheritance",
+        "runtime_authority"
+      ],
+      "first_surface": [
+        "context_contract_read",
+        "projection_lineage_read",
+        "policy_gated_context_export"
+      ],
+      "inspired_by": "DIP shared-context contracts",
+      "layer": "context",
+      "parallel_lane": "shared_context",
+      "purpose": "Permissioned semantic projections for safe product collaboration.",
+      "service_id": "shared-context-service"
+    },
+    {
+      "blocked_authority": [
+        "raw_domain_data_ownership",
+        "runtime_authority",
+        "mutation_authority",
+        "production_decision_authority"
+      ],
+      "first_surface": [
+        "source_registry_read",
+        "source_spine_envelope_validate",
+        "projection_quarantine_evidence"
+      ],
+      "inspired_by": "ML DIP metadata endpoints and compute intent metadata",
+      "layer": "source_projection",
+      "parallel_lane": "source_projection",
+      "purpose": "Mandatory governed source spine envelopes, projection validation, quarantine, and source lineage.",
+      "service_id": "source-ingestion-service"
+    },
+    {
+      "blocked_authority": [
+        "payment_authority",
+        "invoice_mutation",
+        "entitlement_mutation",
+        "runtime_authority"
+      ],
+      "first_surface": [
+        "cost_estimate_read",
+        "usage_attribution_read",
+        "entitlement_projection_read"
+      ],
+      "inspired_by": "ML billing_service",
+      "layer": "economics",
+      "parallel_lane": "cost_evidence",
+      "purpose": "Semantic cost, usage, entitlement projection, and budget evidence.",
+      "service_id": "usage-cost-service"
+    },
+    {
+      "blocked_authority": [
+        "live_execution_authority",
+        "side_effect_authority",
+        "production_decision_authority"
+      ],
+      "first_surface": [
+        "simulation_request_contract",
+        "simulation_result_read",
+        "decision_diff_input"
+      ],
+      "inspired_by": "ML ml_runtime_service",
+      "layer": "simulation",
+      "parallel_lane": "simulation",
+      "purpose": "No-side-effect dry-run and simulation evidence.",
+      "service_id": "simulation-service"
+    },
+    {
+      "blocked_authority": [
+        "direct_state_authority",
+        "runtime_authority",
+        "write_bypass_authority"
+      ],
+      "first_surface": [
+        "rest_query_api",
+        "rest_command_intake",
+        "operator_snapshot_read"
+      ],
+      "inspired_by": "ML api_gateway",
+      "layer": "api",
+      "parallel_lane": "gateway_read_model",
+      "purpose": "REST-authoritative product API and operator UI composition.",
+      "service_id": "gateway-bff"
+    },
+    {
+      "blocked_authority": [
+        "realtime_source_of_truth",
+        "state_authority",
+        "runtime_authority"
+      ],
+      "first_surface": [
+        "progress_event",
+        "rest_recovery_uri",
+        "event_resume_cursor"
+      ],
+      "inspired_by": "ML ws_gateway_service",
+      "layer": "notification",
+      "parallel_lane": "realtime_notifications",
+      "purpose": "Notification-only progress events with REST recovery links.",
+      "service_id": "realtime-notifier"
+    }
+  ],
+  "write_access": false
+}

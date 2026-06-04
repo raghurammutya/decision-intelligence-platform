@@ -1,0 +1,18 @@
+{
+  "production_decision_authority": false,
+  "replay_snapshot_required": true,
+  "required_fields": [
+    "batch_id",
+    "source_file_hash",
+    "row_count",
+    "schema_version",
+    "replay_snapshot_id",
+    "validation_summary"
+  ],
+  "row_level_spine_required": true,
+  "runtime_authority": false,
+  "schema_version": "dip-batch-import-contract/v1",
+  "service_id": "source-ingestion-service",
+  "source_file_hash_algorithm": "sha256",
+  "write_access": false
+}

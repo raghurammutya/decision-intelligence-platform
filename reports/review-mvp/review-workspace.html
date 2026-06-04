@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DIP Review Workspace</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color: #17202a; }
+    table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+    th, td { border: 1px solid #d5d8dc; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #eef2f7; }
+    .status { font-weight: 700; color: #146c2e; }
+  </style>
+</head>
+<body>
+  <h1>DIP Review Workspace</h1>
+  <p class="status">Review acceptance: true | API acceptance: true</p>
+  <p>Runtime authority: false | Write access: false | Production decision authority: false</p>
+  <h2>Decision Review</h2>
+  <p>Preflight: approval_required</p>
+  <p>Simulation cases: 3 | Changed outcomes: 3</p>
+  <p>Local intake case: local-intake-case-001 | Manifest events: 5</p>
+  <p>Review action: approved_for_review_record | Blocked intake state: blocked</p>
+  <h2>Review Workflow</h2>
+  <p>Request changes: changes_requested | Assignment: review_required | Expired review auto-approval: false</p>
+  <table>
+    <thead><tr><th>Case</th><th>State</th><th>Severity</th><th>Assignee</th><th>SLA</th><th>Required Action</th></tr></thead>
+    <tbody><tr><td>local-intake-case-001</td><td>review_approved</td><td>medium</td><td>platform-operator</td><td>complete</td><td>none</td></tr>
+<tr><td>review-case-002</td><td>blocked</td><td>authority</td><td>unassigned</td><td>blocked</td><td>resolve_blocked_claims</td></tr>
+<tr><td>review-case-003</td><td>changes_requested</td><td>governance</td><td>platform-operator</td><td>due</td><td>update_decision_spec</td></tr>
+<tr><td>review-case-004</td><td>review_required</td><td>medium</td><td>unassigned</td><td>due</td><td>complete_review</td></tr>
+<tr><td>review-case-005</td><td>expired</td><td>operational</td><td>unassigned</td><td>expired</td><td>reopen_or_close_review</td></tr></tbody>
+  </table>
+  <h2>Decision Diff Summary</h2>
+  <p>Policy impact: approval_required | Approval impact: approval_required | Cost impact: not_estimated_pre_runtime</p>
+  <p>Risk changed: false | Capability dependency impact: unchanged</p>
+  <h2>Trust Summary</h2>
+  <ul><li>replay_not_verified</li>
+<li>review_approved</li></ul>
+  <p>State transition valid: true | Runtime state present: false</p>
+  <h2>Replay Readiness</h2>
+  <p>Replay ready: false | Deterministic runtime replay enabled: false</p>
+  <p>Policy version: policy-config-service@0.1.0-pre | Simulation input set: default-simulation-cases/v1</p>
+  <h2>Case Investigation</h2>
+  <p>Investigation case: local-intake-case-001 | Evidence events: 6 | Review actions: 2</p>
+  <h2>Replay Attempt</h2>
+  <p>Replay final state: replay_blocked | Executes anything: false | Runtime replay enabled: false</p>
+  <h2>Evidence Bundle</h2>
+  <p>Bundle case: local-intake-case-001 | Events: 6 | Manifest events: 6</p>
+  <h2>Lineage Graph</h2>
+  <table>
+    <thead><tr><th>From</th><th>Relationship</th><th>To</th></tr></thead>
+    <tbody><tr><td>decision_spec</td><td>contributes_to</td><td>policy_preflight</td></tr>
+<tr><td>policy_preflight</td><td>contributes_to</td><td>simulation</td></tr>
+<tr><td>simulation</td><td>contributes_to</td><td>decision_diff</td></tr>
+<tr><td>decision_diff</td><td>contributes_to</td><td>review_queue</td></tr>
+<tr><td>review_queue</td><td>contributes_to</td><td>review_action</td></tr>
+<tr><td>review_action</td><td>contributes_to</td><td>case_manifest</td></tr></tbody>
+  </table>
+  <h2>Filtered Queue Summary</h2>
+  <p>Filter count: 1 | Filters: {&quot;blocked_claim&quot;: &quot;runtime_authority&quot;, &quot;state&quot;: &quot;blocked&quot;}</p>
+  <h2>Cases</h2>
+  <table>
+    <thead><tr><th>Case</th><th>State</th><th>Severity</th><th>SLA</th><th>Required Action</th><th>Events</th></tr></thead>
+    <tbody><tr><td>local-intake-case-001</td><td>review_approved</td><td>medium</td><td>complete</td><td>none</td><td>6</td></tr>
+<tr><td>review-case-002</td><td>blocked</td><td>authority</td><td>blocked</td><td>resolve_blocked_claims</td><td>6</td></tr>
+<tr><td>review-case-003</td><td>changes_requested</td><td>governance</td><td>due</td><td>update_decision_spec</td><td>6</td></tr>
+<tr><td>review-case-004</td><td>review_required</td><td>medium</td><td>due</td><td>complete_review</td><td>6</td></tr>
+<tr><td>review-case-005</td><td>expired</td><td>operational</td><td>expired</td><td>reopen_or_close_review</td><td>6</td></tr></tbody>
+  </table>
+  <h2>Blocked Claims</h2>
+  <ul><li>approval_authority</li>
+<li>automated_approval</li>
+<li>delete_authority</li>
+<li>direct_database_access</li>
+<li>direct_state_authority</li>
+<li>entitlement_mutation</li>
+<li>implicit_data_inheritance</li>
+<li>invoice_mutation</li>
+<li>live_execution_authority</li>
+<li>marketplace_execution_authority</li>
+<li>message_as_truth</li>
+<li>mutable_history_authority</li>
+<li>mutation_authority</li>
+<li>payment_authority</li>
+<li>policy_mutation_authority</li>
+<li>production_decision_authority</li>
+<li>raw_domain_data_ownership</li>
+<li>realtime_source_of_truth</li>
+<li>runtime_authority</li>
+<li>secret_authority</li>
+<li>side_effect_authority</li>
+<li>state_authority</li>
+<li>untrusted_runtime_authority</li>
+<li>write_access</li>
+<li>write_bypass_authority</li></ul>
+  <h2>Unblock Conditions</h2>
+  <table>
+    <thead><tr><th>Claim</th><th>Severity</th><th>Reason</th><th>Unblock Condition</th></tr></thead>
+    <tbody><tr><td>ai_approval</td><td>governance</td><td>AI may propose but cannot approve its own output.</td><td>Do not unblock as autonomous approval; require human reviewer identity, rationale, timestamp, and approval evidence.</td></tr>
+<tr><td>production_decision_authority</td><td>certification</td><td>Production authority requires certified governance and release controls.</td><td>Complete release certification, external approval integration, live identity evidence, and production case-store readiness.</td></tr>
+<tr><td>runtime_authority</td><td>authority</td><td>Runtime execution is outside the pre-runtime review wedge.</td><td>Add governed runtime admission, deterministic replay evidence, rollback evidence, and explicit production approval.</td></tr>
+<tr><td>write_access</td><td>security</td><td>Write-capable adapters are blocked until side-effect controls exist.</td><td>Provide adapter isolation, mutation audit, policy allowlist, and reviewer-approved side-effect tests.</td></tr></tbody>
+  </table>
+  <h2>Case Timeline</h2>
+  <table>
+    <thead><tr><th>Event</th><th>Type</th><th>Classification</th><th>Summary</th></tr></thead>
+    <tbody><tr><td>review-mvp-event-001</td><td>decision_intake_recorded</td><td>observed</td><td>decision intake recorded</td></tr>
+<tr><td>review-mvp-event-002</td><td>policy_preflight_recorded</td><td>observed</td><td>policy preflight recorded</td></tr>
+<tr><td>review-mvp-event-003</td><td>simulation_recorded</td><td>observed</td><td>simulation recorded</td></tr>
+<tr><td>review-mvp-event-004</td><td>decision_diff_recorded</td><td>observed</td><td>decision diff recorded</td></tr>
+<tr><td>review-mvp-event-005</td><td>review_queue_item_recorded</td><td>observed</td><td>review queue item recorded</td></tr>
+<tr><td>review-mvp-event-006</td><td>review_only_approval_recorded</td><td>observed</td><td>review only approval recorded</td></tr></tbody>
+  </table>
+</body>
+</html>

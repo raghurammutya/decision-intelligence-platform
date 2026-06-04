@@ -1,0 +1,23 @@
+{
+  "acceptance_id": "standalone-dip-product-plan-acceptance-2026-05-24",
+  "api_resource_count": 13,
+  "case_event_count": 3,
+  "completed_steps": [
+    "lock_ml_evidence",
+    "standalone_repo_skeleton",
+    "core_schema_primitives",
+    "fixture_backed_product_api",
+    "append_only_case_evidence_store",
+    "operator_dashboard",
+    "acceptance_gates",
+    "ml_adoption_adapter_plan"
+  ],
+  "failures": [],
+  "passed": true,
+  "primitive_count": 6,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-product-plan-acceptance/v1",
+  "service_count": 11,
+  "write_access": false
+}

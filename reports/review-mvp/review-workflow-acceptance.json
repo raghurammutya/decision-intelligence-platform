@@ -1,0 +1,11 @@
+{
+  "assignment_external_write_performed": false,
+  "expired_reviews_auto_approve": false,
+  "passed": true,
+  "queue_contract_present": true,
+  "request_changes_executes_anything": false,
+  "review_actions_append_only": true,
+  "runtime_authority": false,
+  "schema_version": "dip-review-workflow-acceptance/v1",
+  "write_access": false
+}

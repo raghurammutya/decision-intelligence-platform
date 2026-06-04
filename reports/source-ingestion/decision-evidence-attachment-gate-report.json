@@ -1,0 +1,54 @@
+{
+  "allowed_count": 2,
+  "denied_count": 1,
+  "gates": [
+    {
+      "attachment_decision": "allow_decision_evidence_attachment",
+      "denial_reasons": [],
+      "policy_gate_decision": "allow_case_attachment",
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "quality_band": "trusted",
+      "quality_score": 100,
+      "runtime_authority": false,
+      "source_event_id": "ticker-event-001",
+      "unblock_conditions": [],
+      "write_access": false
+    },
+    {
+      "attachment_decision": "allow_decision_evidence_attachment",
+      "denial_reasons": [],
+      "policy_gate_decision": "allow_case_attachment",
+      "projection_id": "support.ticket_state:v1:ticket-http-001",
+      "quality_band": "trusted",
+      "quality_score": 100,
+      "runtime_authority": false,
+      "source_event_id": "ticket-http-001",
+      "unblock_conditions": [],
+      "write_access": false
+    },
+    {
+      "attachment_decision": "deny_decision_evidence_attachment",
+      "denial_reasons": [
+        "no_authority_leakage",
+        "spine_valid"
+      ],
+      "policy_gate_decision": "deny_case_attachment",
+      "projection_id": "trading.order_state:v1:order-event-unsafe-001",
+      "quality_band": "blocked",
+      "quality_score": 85,
+      "runtime_authority": false,
+      "source_event_id": "order-event-unsafe-001",
+      "unblock_conditions": [
+        "no_authority_leakage",
+        "spine_valid"
+      ],
+      "write_access": false
+    }
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-decision-evidence-attachment-gate-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

@@ -1,0 +1,10 @@
+{
+  "ai_override_allowed": false,
+  "decision": "approval_required",
+  "decision_id": "review-mvp-decision-001",
+  "denied_claims": [],
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-policy-preflight/v1",
+  "write_access": false
+}

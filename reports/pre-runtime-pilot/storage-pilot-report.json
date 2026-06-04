@@ -1,0 +1,70 @@
+{
+  "backup_restore": {
+    "backup_path": "/home/stocksadmin/workspace/decision-intelligence-platform/reports/pre-runtime-pilot/backup.sql",
+    "production_restore_executed": false,
+    "restore_dry_run_passed": true,
+    "restored_tables": [
+      "approvals",
+      "audit_exports",
+      "capability_registry",
+      "case_events",
+      "cases",
+      "idempotency_keys",
+      "migration_versions",
+      "request_audit_log",
+      "review_actions"
+    ],
+    "runtime_authority": false,
+    "schema_version": "dip-storage-backup-restore-dry-run/v1",
+    "write_access": false
+  },
+  "json_adapter_retained": true,
+  "migration": {
+    "database_path": "/home/stocksadmin/workspace/decision-intelligence-platform/reports/pre-runtime-pilot/pre-runtime-pilot.sqlite",
+    "migration_executed": true,
+    "production_decision_authority": false,
+    "production_migration_executed": false,
+    "required_tables": [
+      "cases",
+      "case_events",
+      "review_actions",
+      "approvals",
+      "capability_registry",
+      "audit_exports"
+    ],
+    "required_tables_present": true,
+    "runtime_authority": false,
+    "schema_version": "dip-sqlite-migration-report/v1",
+    "tables": [
+      "approvals",
+      "audit_exports",
+      "capability_registry",
+      "case_events",
+      "cases",
+      "idempotency_keys",
+      "migration_versions",
+      "request_audit_log",
+      "review_actions"
+    ],
+    "write_access": false
+  },
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-storage-pilot-report/v1",
+  "seed": {
+    "counts": {
+      "approvals": 0,
+      "audit_exports": 1,
+      "capability_registry": 4,
+      "case_events": 0,
+      "cases": 5,
+      "review_actions": 0
+    },
+    "runtime_authority": false,
+    "schema_version": "dip-storage-seed-report/v1",
+    "write_access": false
+  },
+  "sqlite_path": "/home/stocksadmin/workspace/decision-intelligence-platform/reports/pre-runtime-pilot/pre-runtime-pilot.sqlite",
+  "write_access": false
+}

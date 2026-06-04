@@ -1,0 +1,27 @@
+{
+  "backup_restore_dry_run": "reports/pre-runtime-pilot/backup.sql",
+  "correlation_ids": {
+    "header": "x-correlation-id",
+    "implemented": true
+  },
+  "idempotency_keys": {
+    "implemented": true,
+    "scope": "in_memory_pilot_command_cache"
+  },
+  "production_decision_authority": false,
+  "rate_limits": {
+    "implemented": "contract_only",
+    "live_distributed_rate_limit": false
+  },
+  "runtime_authority": false,
+  "schema_version": "dip-hardening-report/v1",
+  "size_limits": {
+    "implemented": true,
+    "max_body_bytes": 65536
+  },
+  "structured_errors": {
+    "implemented": true,
+    "schema_version": "dip-error/v1"
+  },
+  "write_access": false
+}

@@ -1,0 +1,122 @@
+{
+  "forbidden_methods": [
+    "DELETE",
+    "PUT",
+    "PATCH"
+  ],
+  "production_decision_authority": false,
+  "route_count": 12,
+  "routes": [
+    {
+      "intake_only": false,
+      "method": "GET",
+      "path": "/health",
+      "read_only": true,
+      "review_action_only": false,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "GET",
+      "path": "/api/v1/operator-snapshot",
+      "read_only": true,
+      "review_action_only": false,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "GET",
+      "path": "/api/v1/review-mvp",
+      "read_only": true,
+      "review_action_only": false,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "GET",
+      "path": "/api/v1/cases",
+      "read_only": true,
+      "review_action_only": false,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "GET",
+      "path": "/api/v1/cases/{case_id}",
+      "read_only": true,
+      "review_action_only": false,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "GET",
+      "path": "/api/v1/blocked-claims",
+      "read_only": true,
+      "review_action_only": false,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "GET",
+      "path": "/api/v1/runtime-authority",
+      "read_only": true,
+      "review_action_only": false,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": true,
+      "method": "POST",
+      "path": "/api/v1/decisions:intake",
+      "read_only": false,
+      "review_action_only": false,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "POST",
+      "path": "/api/v1/cases/{case_id}:approve-review",
+      "read_only": false,
+      "review_action_only": true,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "POST",
+      "path": "/api/v1/cases/{case_id}:request-changes",
+      "read_only": false,
+      "review_action_only": true,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "POST",
+      "path": "/api/v1/cases/{case_id}:assign-reviewer",
+      "read_only": false,
+      "review_action_only": true,
+      "runtime_authority": false,
+      "write_access": false
+    },
+    {
+      "intake_only": false,
+      "method": "POST",
+      "path": "/api/v1/cases/{case_id}:mark-not-applicable",
+      "read_only": false,
+      "review_action_only": true,
+      "runtime_authority": false,
+      "write_access": false
+    }
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-route-registry/v1",
+  "write_access": false
+}

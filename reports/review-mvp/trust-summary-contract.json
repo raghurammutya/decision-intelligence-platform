@@ -1,0 +1,16 @@
+{
+  "classifications": [
+    "observed",
+    "reviewer_approved"
+  ],
+  "items": [
+    "replay_not_verified",
+    "review_approved"
+  ],
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-trust-summary/v1",
+  "state": "review_approved",
+  "unknown_classifications": [],
+  "write_access": false
+}

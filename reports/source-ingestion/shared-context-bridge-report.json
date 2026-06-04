@@ -1,0 +1,66 @@
+{
+  "context_count": 2,
+  "contexts": [
+    {
+      "context_id": "shared-context:trading.market_snapshot:v1:ticker-event-001",
+      "context_type": "governed_source_projection",
+      "lineage": {
+        "adapter_version": "1.0.0",
+        "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+        "schema_version": "trading.market_snapshot/v1",
+        "source_payload_hash": "sha256:cfb338295dc6d04bf292508b4779201053359990caeb730b26eb19930bf3b0ce",
+        "source_registry_ref": "reports/source-ingestion/source-registry.json"
+      },
+      "privacy": {
+        "masking_applied": true,
+        "no_credentials": true,
+        "no_secrets": true,
+        "pii_class": "none",
+        "raw_payload_retained": false,
+        "sensitive_fields_removed": []
+      },
+      "product_pack": "trading-pack",
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "purpose": "decision_review_and_simulation",
+      "raw_payload_shared": false,
+      "runtime_authority": false,
+      "schema_version": "trading.market_snapshot/v1",
+      "write_access": false
+    },
+    {
+      "context_id": "shared-context:support.ticket_state:v1:ticket-http-001",
+      "context_type": "governed_source_projection",
+      "lineage": {
+        "adapter_version": "1.0.0",
+        "projection_id": "support.ticket_state:v1:ticket-http-001",
+        "schema_version": "support.ticket_state/v1",
+        "source_payload_hash": "sha256:3e1c5f73541d318327bdc867bb12adca57debc7ebbf06125819099f471b5a736",
+        "source_registry_ref": "reports/source-ingestion/source-registry.json"
+      },
+      "privacy": {
+        "masking_applied": true,
+        "no_credentials": true,
+        "no_secrets": true,
+        "pii_class": "none",
+        "raw_payload_retained": false,
+        "sensitive_fields_removed": []
+      },
+      "product_pack": "support-pack",
+      "projection_id": "support.ticket_state:v1:ticket-http-001",
+      "purpose": "decision_review_and_simulation",
+      "raw_payload_shared": false,
+      "runtime_authority": false,
+      "schema_version": "support.ticket_state/v1",
+      "write_access": false
+    }
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "projection_only": true,
+  "raw_data_shared": false,
+  "runtime_authority": false,
+  "schema_version": "dip-shared-context-bridge-report/v1",
+  "service_id": "source-ingestion-service",
+  "target_service": "shared-context-service",
+  "write_access": false
+}

@@ -1,0 +1,26 @@
+{
+  "adapter": "postgres_contract_only",
+  "append_only_case_tables_required": true,
+  "blocked_claims": [
+    "live_postgres_connection_not_observed",
+    "migration_execution_not_observed",
+    "backup_restore_drill_not_observed"
+  ],
+  "delete_authority": false,
+  "external_write_access": false,
+  "live_connection_observed": false,
+  "migration_execution_observed": false,
+  "mutation_authority": false,
+  "production_decision_authority": false,
+  "required_tables": [
+    "decision_cases",
+    "case_events",
+    "review_queue_items",
+    "approval_records",
+    "capability_versions",
+    "audit_exports"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-database-adapter-contract/v1",
+  "write_access": false
+}

@@ -1,0 +1,24 @@
+{
+  "api_id": "standalone-dip-fixture-api-2026-05-24",
+  "commands_are_intake_only": true,
+  "fixture_backed": true,
+  "realtime_authoritative": false,
+  "resources": {
+    "approvals": "/api/v1/approvals",
+    "capability_graph": "/api/v1/capability-graph",
+    "cases": "/api/v1/cases",
+    "decision_diffs": "/api/v1/decision-diffs",
+    "decisions": "/api/v1/decisions",
+    "evidence": "/api/v1/evidence",
+    "policy_preflight": "/api/v1/policies/preflight",
+    "review_queue": "/api/v1/review-queue",
+    "runtime_authority": "/api/v1/runtime/authority",
+    "shared_context": "/api/v1/shared-context",
+    "simulations": "/api/v1/simulations",
+    "source_ingestion": "/api/v1/source-ingestion",
+    "usage": "/api/v1/usage"
+  },
+  "runtime_authority": false,
+  "schema_version": "dip-product-api-snapshot/v1",
+  "write_access": false
+}

@@ -1,0 +1,54 @@
+{
+  "blocked_authority_flags": [
+    "execution_authority",
+    "mutation_authority",
+    "broker_write_authority",
+    "production_decision_authority"
+  ],
+  "ingestion_modes": [
+    "rest_snapshot",
+    "realtime_event",
+    "batch_import"
+  ],
+  "mandatory_path": [
+    "source_adapter",
+    "source_spine_envelope",
+    "projection_validator",
+    "projection_store_or_quarantine",
+    "lineage_index"
+  ],
+  "production_decision_authority": false,
+  "raw_payload_default_storage": "disabled",
+  "realtime_authoritative": false,
+  "required_authority_flags": [
+    "read_authority",
+    "proposal_authority",
+    "simulation_authority",
+    "replay_authority",
+    "execution_authority",
+    "mutation_authority",
+    "production_decision_authority"
+  ],
+  "required_spine_sections": [
+    "spine_version",
+    "source_event_id",
+    "correlation_id",
+    "idempotency_key",
+    "product_pack",
+    "source_service",
+    "source_adapter",
+    "source_operation",
+    "source_mode",
+    "ingested_at",
+    "evidence",
+    "authority",
+    "privacy",
+    "lineage",
+    "quality",
+    "payload"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-source-projection-contract/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

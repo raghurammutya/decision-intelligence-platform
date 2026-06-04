@@ -1,0 +1,3 @@
+{"case_id": "dip-product-plan-case-001", "classification": "contract_only", "event_id": "case-event-001", "event_type": "decision_spec_registered", "summary": "Standalone DIP service plan registered."}
+{"case_id": "dip-product-plan-case-001", "classification": "reviewer_approved", "event_id": "case-event-002", "event_type": "authority_denial_recorded", "summary": "Runtime, write, and production decision authority remain blocked."}
+{"case_id": "dip-product-plan-case-001", "classification": "observed", "event_id": "case-event-003", "event_type": "ml_adoption_boundary_recorded", "summary": "ML is a future adopter and reference source, not the DIP runtime."}

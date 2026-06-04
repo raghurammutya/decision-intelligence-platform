@@ -1,0 +1,14 @@
+{
+  "container_contract": "Dockerfile.pre-runtime-pilot",
+  "contains_secrets": false,
+  "env_template": ".env.pre-runtime-pilot.example",
+  "health_endpoint": "/health",
+  "local_run_script": "scripts/run_pre_runtime_pilot.sh",
+  "passed": true,
+  "production_decision_authority": false,
+  "production_deploy_executed": false,
+  "readiness_endpoint": "/ready",
+  "runtime_authority": false,
+  "schema_version": "dip-deployment-pilot-report/v1",
+  "write_access": false
+}

@@ -1,0 +1,12 @@
+{
+  "filtered_projection_count": 1,
+  "get_projection_available": true,
+  "list_projection_count": 1,
+  "passed": true,
+  "production_decision_authority": false,
+  "raw_payload_returned": false,
+  "runtime_authority": false,
+  "schema_version": "dip-projection-query-api-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

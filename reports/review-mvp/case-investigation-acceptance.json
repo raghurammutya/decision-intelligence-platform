@@ -1,0 +1,13 @@
+{
+  "case_investigation_contract_present": true,
+  "deterministic_runtime_replay_enabled": false,
+  "evidence_bundle_contains_events": true,
+  "evidence_bundle_contains_manifest": true,
+  "filters_return_cases": true,
+  "lineage_graph_complete": true,
+  "passed": true,
+  "replay_attempt_executes_anything": false,
+  "runtime_authority": false,
+  "schema_version": "dip-case-investigation-acceptance/v1",
+  "write_access": false
+}

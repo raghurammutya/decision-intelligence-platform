@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-replay-snapshot-report/v1",
+  "service_id": "source-ingestion-service",
+  "snapshot": {
+    "projection_count": 1,
+    "projections": [
+      {
+        "adapter_version": "1.0.0",
+        "freshness_state": "fresh",
+        "payload_hash": "sha256:cfb338295dc6d04bf292508b4779201053359990caeb730b26eb19930bf3b0ce",
+        "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+        "schema_version": "trading.market_snapshot/v1"
+      }
+    ],
+    "runtime_authority": false,
+    "snapshot_id": "source-replay-snapshot-001",
+    "write_access": false
+  },
+  "write_access": false
+}

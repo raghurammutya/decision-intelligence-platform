@@ -1,0 +1,23 @@
+{
+  "completed_iterations": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "percent_complete": 70,
+  "production_decision_authority": false,
+  "remaining_blockers": [
+    "live durable database",
+    "live identity provider",
+    "external approval provider",
+    "deployment automation",
+    "runtime authority gates",
+    "marketplace execution isolation"
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-product-progress-report/v1",
+  "target_percent_after_iteration_e": 70,
+  "write_access": false
+}

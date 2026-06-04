@@ -1,0 +1,21 @@
+{
+  "blocked_claims": [
+    "production_durable_database_not_attached",
+    "migration_evidence_missing",
+    "external_write_adapters_blocked"
+  ],
+  "case_store_ready": true,
+  "evidence_bundle_ready": true,
+  "failures": [],
+  "filters_ready": true,
+  "investigation_ready": true,
+  "iteration": "B-case-and-review-platform",
+  "passed": true,
+  "production_decision_authority": false,
+  "replay_metadata_ready": true,
+  "review_actions_ready": true,
+  "review_queue_ready": true,
+  "runtime_authority": false,
+  "schema_version": "dip-iteration-b-acceptance/v1",
+  "write_access": false
+}

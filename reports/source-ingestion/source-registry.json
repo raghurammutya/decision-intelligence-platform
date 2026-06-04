@@ -1,0 +1,107 @@
+{
+  "adapter_count": 5,
+  "adapters": [
+    {
+      "adapter_id": "trading-pack.ticker.adapter.v1",
+      "adapter_version": "1.0.0",
+      "allowed_source_modes": [
+        "rest_snapshot",
+        "realtime_event",
+        "batch_import"
+      ],
+      "evidence_classification": "observed",
+      "freshness_window_seconds": 30,
+      "product_pack": "trading-pack",
+      "projection_schema": "trading.market_snapshot/v1",
+      "runtime_authority": false,
+      "source_operation": "read_market_snapshot",
+      "source_service": "ticker_service",
+      "trust_class": "product_pack_adapter",
+      "ttl_seconds": 60,
+      "write_access": false
+    },
+    {
+      "adapter_id": "trading-pack.order.adapter.v1",
+      "adapter_version": "1.0.0",
+      "allowed_source_modes": [
+        "rest_snapshot",
+        "realtime_event",
+        "batch_import"
+      ],
+      "evidence_classification": "observed",
+      "freshness_window_seconds": 60,
+      "product_pack": "trading-pack",
+      "projection_schema": "trading.order_state/v1",
+      "runtime_authority": false,
+      "source_operation": "read_order_state",
+      "source_service": "order_service",
+      "trust_class": "product_pack_adapter",
+      "ttl_seconds": 300,
+      "write_access": false
+    },
+    {
+      "adapter_id": "trading-pack.payoff.adapter.v1",
+      "adapter_version": "1.0.0",
+      "allowed_source_modes": [
+        "rest_snapshot",
+        "realtime_event",
+        "batch_import"
+      ],
+      "evidence_classification": "inferred",
+      "freshness_window_seconds": 300,
+      "product_pack": "trading-pack",
+      "projection_schema": "trading.payoff_scenario/v1",
+      "runtime_authority": false,
+      "source_operation": "read_payoff_scenario",
+      "source_service": "payoff_service",
+      "trust_class": "product_pack_adapter",
+      "ttl_seconds": 900,
+      "write_access": false
+    },
+    {
+      "adapter_id": "trading-pack.screener.adapter.v1",
+      "adapter_version": "1.0.0",
+      "allowed_source_modes": [
+        "rest_snapshot",
+        "realtime_event",
+        "batch_import"
+      ],
+      "evidence_classification": "derived",
+      "freshness_window_seconds": 300,
+      "product_pack": "trading-pack",
+      "projection_schema": "trading.candidate_universe/v1",
+      "runtime_authority": false,
+      "source_operation": "read_candidate_universe",
+      "source_service": "screener_service",
+      "trust_class": "product_pack_adapter",
+      "ttl_seconds": 900,
+      "write_access": false
+    },
+    {
+      "adapter_id": "support-pack.ticket.adapter.v1",
+      "adapter_version": "1.0.0",
+      "allowed_source_modes": [
+        "rest_snapshot",
+        "realtime_event",
+        "batch_import"
+      ],
+      "evidence_classification": "observed",
+      "freshness_window_seconds": 300,
+      "product_pack": "support-pack",
+      "projection_schema": "support.ticket_state/v1",
+      "runtime_authority": false,
+      "source_operation": "read_ticket_state",
+      "source_service": "support_service",
+      "trust_class": "product_pack_adapter",
+      "ttl_seconds": 900,
+      "write_access": false
+    }
+  ],
+  "dip_owns_governed_projections_only": true,
+  "production_decision_authority": false,
+  "raw_domain_data_owned_by_packs": true,
+  "runtime_authority": false,
+  "schema_version": "dip-source-registry/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

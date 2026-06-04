@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DIP Operator Trust Surface</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color: #17202a; }
+    table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+    th, td { border: 1px solid #d5d8dc; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #eef2f7; }
+    .status { font-weight: 700; color: #146c2e; }
+  </style>
+</head>
+<body>
+  <h1>DIP Operator Trust Surface</h1>
+  <p class="status">Runtime authority: false</p>
+  <p>Services: 11 | Review items: 1 | Capability nodes: 11</p>
+  <h2>Review Queue MVP</h2>
+  <p>Available: true | Acceptance: true | Preflight: approval_required</p>
+  <p>Simulation cases: 3 | Changed outcomes: 3 | Approval: approved_for_review_record</p>
+  <h2>Blocked Claims</h2>
+  <ul><li>approval_authority</li>
+<li>automated_approval</li>
+<li>delete_authority</li>
+<li>direct_database_access</li>
+<li>direct_state_authority</li>
+<li>entitlement_mutation</li>
+<li>implicit_data_inheritance</li>
+<li>invoice_mutation</li>
+<li>live_execution_authority</li>
+<li>marketplace_execution_authority</li>
+<li>message_as_truth</li>
+<li>mutable_history_authority</li>
+<li>mutation_authority</li>
+<li>payment_authority</li>
+<li>policy_mutation_authority</li>
+<li>production_decision_authority</li>
+<li>raw_domain_data_ownership</li>
+<li>realtime_source_of_truth</li>
+<li>runtime_authority</li>
+<li>secret_authority</li>
+<li>side_effect_authority</li>
+<li>state_authority</li>
+<li>untrusted_runtime_authority</li>
+<li>write_access</li>
+<li>write_bypass_authority</li></ul>
+  <h2>Services</h2>
+  <table>
+    <thead><tr><th>Service</th><th>Layer</th><th>Lane</th><th>Blocked Authority</th></tr></thead>
+    <tbody><tr><td>identity-evidence-service</td><td>foundation</td><td>foundation_metadata</td><td>approval_authority, mutation_authority, secret_authority, runtime_authority</td></tr>
+<tr><td>policy-config-service</td><td>foundation</td><td>foundation_metadata</td><td>policy_mutation_authority, secret_authority, runtime_authority</td></tr>
+<tr><td>capability-registry-service</td><td>capability</td><td>capability_metadata</td><td>marketplace_execution_authority, untrusted_runtime_authority, write_access</td></tr>
+<tr><td>case-evidence-service</td><td>trust</td><td>case_evidence</td><td>delete_authority, mutable_history_authority, runtime_authority</td></tr>
+<tr><td>review-workflow-service</td><td>human_workflow</td><td>human_workflow</td><td>automated_approval, message_as_truth, runtime_authority</td></tr>
+<tr><td>shared-context-service</td><td>context</td><td>shared_context</td><td>direct_database_access, implicit_data_inheritance, runtime_authority</td></tr>
+<tr><td>source-ingestion-service</td><td>source_projection</td><td>source_projection</td><td>raw_domain_data_ownership, runtime_authority, mutation_authority, production_decision_authority</td></tr>
+<tr><td>usage-cost-service</td><td>economics</td><td>cost_evidence</td><td>payment_authority, invoice_mutation, entitlement_mutation, runtime_authority</td></tr>
+<tr><td>simulation-service</td><td>simulation</td><td>simulation</td><td>live_execution_authority, side_effect_authority, production_decision_authority</td></tr>
+<tr><td>gateway-bff</td><td>api</td><td>gateway_read_model</td><td>direct_state_authority, runtime_authority, write_bypass_authority</td></tr>
+<tr><td>realtime-notifier</td><td>notification</td><td>realtime_notifications</td><td>realtime_source_of_truth, state_authority, runtime_authority</td></tr></tbody>
+  </table>
+</body>
+</html>

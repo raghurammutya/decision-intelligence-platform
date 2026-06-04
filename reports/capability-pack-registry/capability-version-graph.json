@@ -1,0 +1,57 @@
+{
+  "edges": [
+    {
+      "from": "dip-simulation-dry-run@0.1.0-pre",
+      "relationship": "depends_on",
+      "to": "dip-policy-preflight@0.1.0-pre"
+    },
+    {
+      "from": "dip-case-evidence-bundle@0.1.0-pre",
+      "relationship": "depends_on",
+      "to": "dip-policy-preflight@0.1.0-pre"
+    },
+    {
+      "from": "dip-case-evidence-bundle@0.1.0-pre",
+      "relationship": "depends_on",
+      "to": "dip-simulation-dry-run@0.1.0-pre"
+    },
+    {
+      "from": "future-ml-trading-pack-adapter@0.1.0-pre",
+      "relationship": "depends_on",
+      "to": "dip-case-evidence-bundle@0.1.0-pre"
+    }
+  ],
+  "nodes": [
+    {
+      "capability_id": "dip-policy-preflight",
+      "certification_state": "observed",
+      "node_id": "dip-policy-preflight@0.1.0-pre",
+      "trust_class": "trusted_internal",
+      "version": "0.1.0-pre"
+    },
+    {
+      "capability_id": "dip-simulation-dry-run",
+      "certification_state": "observed",
+      "node_id": "dip-simulation-dry-run@0.1.0-pre",
+      "trust_class": "trusted_internal",
+      "version": "0.1.0-pre"
+    },
+    {
+      "capability_id": "dip-case-evidence-bundle",
+      "certification_state": "observed",
+      "node_id": "dip-case-evidence-bundle@0.1.0-pre",
+      "trust_class": "trusted_internal",
+      "version": "0.1.0-pre"
+    },
+    {
+      "capability_id": "future-ml-trading-pack-adapter",
+      "certification_state": "candidate",
+      "node_id": "future-ml-trading-pack-adapter@0.1.0-pre",
+      "trust_class": "restricted_external",
+      "version": "0.1.0-pre"
+    }
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-capability-version-graph/v1",
+  "write_access": false
+}

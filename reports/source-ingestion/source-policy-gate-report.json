@@ -1,0 +1,111 @@
+{
+  "allowed_count": 2,
+  "denied_count": 1,
+  "gates": [
+    {
+      "checks": {
+        "adapter_certified": true,
+        "lineage_complete": true,
+        "no_authority_leakage": true,
+        "privacy_tags_complete": true,
+        "projection_fresh": true,
+        "schema_supported": true,
+        "spine_valid": true
+      },
+      "decision": "allow_case_attachment",
+      "freshness": {
+        "age_seconds": 0,
+        "freshness_state": "fresh",
+        "freshness_window_seconds": 30,
+        "production_decision_authority": false,
+        "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+        "required_action": "allow",
+        "runtime_authority": false,
+        "schema_version": "dip-source-freshness-evaluation/v1",
+        "source_event_id": "ticker-event-001",
+        "ttl_seconds": 60,
+        "write_access": false
+      },
+      "production_decision_authority": false,
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "runtime_authority": false,
+      "schema_version": "dip-source-policy-gate-result/v1",
+      "source_event_id": "ticker-event-001",
+      "unblock_conditions": [],
+      "write_access": false
+    },
+    {
+      "checks": {
+        "adapter_certified": true,
+        "lineage_complete": true,
+        "no_authority_leakage": true,
+        "privacy_tags_complete": true,
+        "projection_fresh": true,
+        "schema_supported": true,
+        "spine_valid": true
+      },
+      "decision": "allow_case_attachment",
+      "freshness": {
+        "age_seconds": 0,
+        "freshness_state": "fresh",
+        "freshness_window_seconds": 300,
+        "production_decision_authority": false,
+        "projection_id": "support.ticket_state:v1:ticket-http-001",
+        "required_action": "allow",
+        "runtime_authority": false,
+        "schema_version": "dip-source-freshness-evaluation/v1",
+        "source_event_id": "ticket-http-001",
+        "ttl_seconds": 900,
+        "write_access": false
+      },
+      "production_decision_authority": false,
+      "projection_id": "support.ticket_state:v1:ticket-http-001",
+      "runtime_authority": false,
+      "schema_version": "dip-source-policy-gate-result/v1",
+      "source_event_id": "ticket-http-001",
+      "unblock_conditions": [],
+      "write_access": false
+    },
+    {
+      "checks": {
+        "adapter_certified": true,
+        "lineage_complete": true,
+        "no_authority_leakage": false,
+        "privacy_tags_complete": true,
+        "projection_fresh": true,
+        "schema_supported": true,
+        "spine_valid": false
+      },
+      "decision": "deny_case_attachment",
+      "freshness": {
+        "age_seconds": 0,
+        "freshness_state": "fresh",
+        "freshness_window_seconds": 60,
+        "production_decision_authority": false,
+        "projection_id": "trading.order_state:v1:order-event-unsafe-001",
+        "required_action": "allow",
+        "runtime_authority": false,
+        "schema_version": "dip-source-freshness-evaluation/v1",
+        "source_event_id": "order-event-unsafe-001",
+        "ttl_seconds": 300,
+        "write_access": false
+      },
+      "production_decision_authority": false,
+      "projection_id": "trading.order_state:v1:order-event-unsafe-001",
+      "runtime_authority": false,
+      "schema_version": "dip-source-policy-gate-result/v1",
+      "source_event_id": "order-event-unsafe-001",
+      "unblock_conditions": [
+        "no_authority_leakage",
+        "spine_valid"
+      ],
+      "write_access": false
+    }
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-policy-gate-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

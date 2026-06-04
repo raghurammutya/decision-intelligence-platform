@@ -1,0 +1,9 @@
+{
+  "action": "approve-review",
+  "appends_evidence_only": true,
+  "executes_anything": false,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-reviewer-action-contract/v1",
+  "write_access": false
+}

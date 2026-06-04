@@ -1,0 +1,79 @@
+{
+  "backup_restore": {
+    "backup_path": "/home/stocksadmin/workspace/decision-intelligence-platform/reports/pilot-certification/certified-backup.sql",
+    "production_restore_executed": false,
+    "restore_dry_run_passed": true,
+    "restored_tables": [
+      "approvals",
+      "audit_exports",
+      "capability_registry",
+      "case_events",
+      "cases",
+      "idempotency_keys",
+      "migration_versions",
+      "request_audit_log",
+      "review_actions"
+    ],
+    "runtime_authority": false,
+    "schema_version": "dip-storage-backup-restore-dry-run/v1",
+    "write_access": false
+  },
+  "migration": {
+    "database_path": "/home/stocksadmin/workspace/decision-intelligence-platform/reports/pre-runtime-pilot/pre-runtime-pilot.sqlite",
+    "migration_executed": true,
+    "production_decision_authority": false,
+    "production_migration_executed": false,
+    "required_tables": [
+      "cases",
+      "case_events",
+      "review_actions",
+      "approvals",
+      "capability_registry",
+      "audit_exports",
+      "idempotency_keys",
+      "request_audit_log",
+      "migration_versions"
+    ],
+    "required_tables_present": true,
+    "rollback_plan_observed": true,
+    "runtime_authority": false,
+    "schema_version": "dip-certified-storage-migration-report/v1",
+    "tables": [
+      "approvals",
+      "audit_exports",
+      "capability_registry",
+      "case_events",
+      "cases",
+      "idempotency_keys",
+      "migration_versions",
+      "request_audit_log",
+      "review_actions"
+    ],
+    "versioned_migrations_observed": true,
+    "write_access": false
+  },
+  "passed": true,
+  "persistent_idempotency_ready": true,
+  "postgres_adapter_contract": {
+    "live_postgres_connected": false,
+    "migration_strategy": "same logical schema as certified sqlite pilot",
+    "ready": true,
+    "required_tables": [
+      "cases",
+      "case_events",
+      "review_actions",
+      "approvals",
+      "capability_registry",
+      "audit_exports",
+      "idempotency_keys",
+      "request_audit_log",
+      "migration_versions"
+    ]
+  },
+  "production_decision_authority": false,
+  "request_audit_log_ready": true,
+  "runtime_authority": false,
+  "schema_version": "dip-durable-storage-certification/v1",
+  "sqlite_pilot_certified": true,
+  "write_access": false
+}

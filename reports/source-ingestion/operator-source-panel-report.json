@@ -1,0 +1,17 @@
+{
+  "panel": {
+    "accepted_projections": 2,
+    "adapter_certification_warnings": 3,
+    "authority_leakage_attempts": 1,
+    "freshness_or_quality_warnings": 1,
+    "policy_denials": 1,
+    "quarantine_items": 1
+  },
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-operator-source-panel-report/v1",
+  "service_id": "source-ingestion-service",
+  "ui_route": "/ui/source",
+  "write_access": false
+}

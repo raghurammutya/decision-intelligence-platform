@@ -1,0 +1,56 @@
+{
+  "backup_restore": {
+    "backup_path": "/home/stocksadmin/workspace/decision-intelligence-platform/reports/source-ingestion/source-ingestion-backup.sql",
+    "production_decision_authority": false,
+    "restore_dry_run_passed": true,
+    "restored_tables": [
+      "source_policy_gates",
+      "source_probe_runs",
+      "source_projections",
+      "source_quarantine"
+    ],
+    "runtime_authority": false,
+    "schema_version": "dip-source-sqlite-backup-restore-report/v1",
+    "write_access": false
+  },
+  "jsonl_fixture_output_retained": true,
+  "migration": {
+    "database_path": "/home/stocksadmin/workspace/decision-intelligence-platform/reports/source-ingestion/source-ingestion.sqlite",
+    "production_decision_authority": false,
+    "required_tables": [
+      "source_projections",
+      "source_quarantine",
+      "source_probe_runs",
+      "source_policy_gates"
+    ],
+    "required_tables_present": true,
+    "runtime_authority": false,
+    "schema_version": "dip-source-sqlite-migration-report/v1",
+    "tables": [
+      "source_policy_gates",
+      "source_probe_runs",
+      "source_projections",
+      "source_quarantine"
+    ],
+    "write_access": false
+  },
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-projection-persistence-report/v1",
+  "seed": {
+    "counts": {
+      "source_policy_gates": 0,
+      "source_probe_runs": 0,
+      "source_projections": 2,
+      "source_quarantine": 1
+    },
+    "production_decision_authority": false,
+    "runtime_authority": false,
+    "schema_version": "dip-source-sqlite-seed-report/v1",
+    "write_access": false
+  },
+  "service_id": "source-ingestion-service",
+  "sqlite_path": "/home/stocksadmin/workspace/decision-intelligence-platform/reports/source-ingestion/source-ingestion.sqlite",
+  "write_access": false
+}

@@ -1,0 +1,10 @@
+{
+  "failures": [],
+  "production_decision_authority": false,
+  "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+  "runtime_authority": false,
+  "schema_version": "dip-source-spine-validation/v1",
+  "source_event_id": "ticker-event-001",
+  "valid": true,
+  "write_access": false
+}

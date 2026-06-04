@@ -1,0 +1,25 @@
+{
+  "authoritative_for_decisions": false,
+  "notification_or_projection_only": true,
+  "production_decision_authority": false,
+  "replay_from_rest_or_batch_snapshot_required": true,
+  "required_fields": [
+    "source_event_id",
+    "correlation_id",
+    "idempotency_key",
+    "source_adapter",
+    "rest_recovery_uri",
+    "event_sequence",
+    "event_timestamp"
+  ],
+  "rest_recovery_uri_required": true,
+  "runtime_authority": false,
+  "schema_version": "dip-realtime-ingestion-contract/v1",
+  "service_id": "source-ingestion-service",
+  "supported_transports": [
+    "redis_stream",
+    "websocket_event",
+    "message_bus_event"
+  ],
+  "write_access": false
+}

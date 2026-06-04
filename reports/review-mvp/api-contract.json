@@ -1,0 +1,85 @@
+{
+  "api_id": "review-mvp-local-api",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "read_only": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/operator-snapshot",
+      "read_only": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/review-mvp",
+      "read_only": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/cases",
+      "read_only": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/cases/{case_id}",
+      "read_only": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/blocked-claims",
+      "read_only": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/runtime-authority",
+      "read_only": true
+    },
+    {
+      "intake_only": true,
+      "method": "POST",
+      "path": "/api/v1/decisions:intake",
+      "read_only": false
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/cases/{case_id}:approve-review",
+      "read_only": false,
+      "review_action_only": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/cases/{case_id}:request-changes",
+      "read_only": false,
+      "review_action_only": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/cases/{case_id}:assign-reviewer",
+      "read_only": false,
+      "review_action_only": true
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/cases/{case_id}:mark-not-applicable",
+      "read_only": false,
+      "review_action_only": true
+    }
+  ],
+  "forbidden_claims": [
+    "runtime_authority",
+    "write_access",
+    "production_decision_authority",
+    "ai_approval"
+  ],
+  "forbidden_methods": [
+    "DELETE",
+    "PUT",
+    "PATCH"
+  ],
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-local-api-contract/v1",
+  "write_access": false
+}

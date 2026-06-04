@@ -1,0 +1,34 @@
+{
+  "production_decision_execution_authorized": false,
+  "products": [
+    {
+      "contract_version": "0.1.0-pre",
+      "cross_product_database_access_allowed": false,
+      "declares_all_required_sections": true,
+      "product_id": "support-decision-review",
+      "runtime_authority": "none"
+    },
+    {
+      "contract_version": "0.1.0-pre",
+      "cross_product_database_access_allowed": false,
+      "declares_all_required_sections": true,
+      "product_id": "future-ml-trading-decisions",
+      "runtime_authority": "none"
+    }
+  ],
+  "required_sections": [
+    "product_identity",
+    "owned_decisions",
+    "consumed_capabilities",
+    "provided_capabilities",
+    "shared_context_contracts",
+    "approval_authorities",
+    "policy_requirements",
+    "evidence_outputs",
+    "replay_guarantees",
+    "cost_and_entitlement_model",
+    "runtime_authority"
+  ],
+  "runtime_integration_authorized": false,
+  "schema_version": "dip-product-pack-contracts/v1"
+}

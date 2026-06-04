@@ -1,0 +1,20 @@
+{
+  "packs": [
+    {
+      "accepted_projection_count": 1,
+      "certification_state": "adoption_ready",
+      "product_pack": "trading-pack",
+      "quarantined_projection_count": 1,
+      "schemas": [
+        "trading.market_snapshot/v1",
+        "trading.order_state/v1"
+      ]
+    }
+  ],
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-pack-source-adoption-report/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

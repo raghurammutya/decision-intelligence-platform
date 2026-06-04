@@ -1,0 +1,20 @@
+{
+  "append_only": true,
+  "classification": "contract_only",
+  "contains_secret_material": false,
+  "export_id": "iteration-c-audit-export",
+  "exported_refs": [
+    "/home/stocksadmin/workspace/decision-intelligence-platform/reports/case-review-platform/durable-case-store-contract.json",
+    "/home/stocksadmin/workspace/decision-intelligence-platform/reports/case-review-platform/case-review-platform-contract.json",
+    "/home/stocksadmin/workspace/decision-intelligence-platform/reports/case-review-platform/review-queue-contract.json",
+    "/home/stocksadmin/workspace/decision-intelligence-platform/reports/case-review-platform/review-action-contract.json",
+    "/home/stocksadmin/workspace/decision-intelligence-platform/reports/case-review-platform/case-investigation-contract.json",
+    "/home/stocksadmin/workspace/decision-intelligence-platform/reports/case-review-platform/evidence-bundle.json",
+    "/home/stocksadmin/workspace/decision-intelligence-platform/reports/case-review-platform/iteration-b-acceptance.json"
+  ],
+  "external_write_performed": false,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-audit-export-contract/v1",
+  "write_access": false
+}

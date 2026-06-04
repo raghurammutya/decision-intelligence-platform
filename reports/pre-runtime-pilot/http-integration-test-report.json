@@ -1,0 +1,20 @@
+{
+  "case_id": "pilot-case-001",
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-http-integration-test-report/v1",
+  "steps": {
+    "approve_review": 202,
+    "audit_export": 200,
+    "capability_registry": 200,
+    "cases": 200,
+    "health": 200,
+    "intake": 202,
+    "intake_idempotent_replay": true,
+    "ready": 200,
+    "request_changes": 202,
+    "unauthorized_review": 401
+  },
+  "write_access": false
+}

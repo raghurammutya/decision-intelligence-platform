@@ -1,0 +1,24 @@
+{
+  "case_count": 3,
+  "decision_id": "review-mvp-decision-001",
+  "outputs": [
+    {
+      "case_id": "case-low-risk",
+      "reason": "first wedge is pre-runtime and approval-gated",
+      "result": "review_required"
+    },
+    {
+      "case_id": "case-medium-risk",
+      "reason": "first wedge is pre-runtime and approval-gated",
+      "result": "review_required"
+    },
+    {
+      "case_id": "case-high-risk",
+      "reason": "first wedge is pre-runtime and approval-gated",
+      "result": "review_required"
+    }
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-simulation-result/v1",
+  "side_effects_executed": false
+}

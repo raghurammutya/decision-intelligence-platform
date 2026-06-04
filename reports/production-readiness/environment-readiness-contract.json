@@ -1,0 +1,41 @@
+{
+  "blocked_claims": [
+    "non_local_environments_not_observed",
+    "secret_storage_not_configured",
+    "external_identity_not_configured"
+  ],
+  "environments": [
+    {
+      "name": "local",
+      "observed": true,
+      "runtime_authority": false
+    },
+    {
+      "name": "dev",
+      "observed": false,
+      "runtime_authority": false
+    },
+    {
+      "name": "test",
+      "observed": false,
+      "runtime_authority": false
+    },
+    {
+      "name": "staging",
+      "observed": false,
+      "runtime_authority": false
+    },
+    {
+      "name": "prod",
+      "observed": false,
+      "runtime_authority": false
+    }
+  ],
+  "external_identity_configured": false,
+  "production_decision_authority": false,
+  "release_promotion_automation_configured": false,
+  "runtime_authority": false,
+  "schema_version": "dip-environment-readiness-contract/v1",
+  "secret_storage_configured": false,
+  "write_access": false
+}

@@ -1,0 +1,18 @@
+{
+  "case_count": 5,
+  "case_filter_count": 1,
+  "production_decision_authority": false,
+  "review_queue_count": 5,
+  "runtime_authority": false,
+  "schema_version": "dip-case-review-platform-contract/v1",
+  "surfaces": {
+    "case_investigation": "case-investigation-contract.json",
+    "case_store": "durable-case-store-contract.json",
+    "evidence_bundle": "evidence-bundle.json",
+    "filters": "case-filter-report.json",
+    "replay": "replay-attempt-record.json",
+    "review_actions": "review-action-contract.json",
+    "review_queue": "review-queue-contract.json"
+  },
+  "write_access": false
+}

@@ -1,0 +1,24 @@
+{
+  "edges": [
+    {
+      "from": "source:ticker_service:ticker-event-001",
+      "relationship": "normalizes_to",
+      "to": "projection:trading.market_snapshot:v1:ticker-event-001"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "source:ticker_service:ticker-event-001",
+      "service": "ticker_service",
+      "type": "source_event"
+    },
+    {
+      "node_id": "projection:trading.market_snapshot:v1:ticker-event-001",
+      "schema": "trading.market_snapshot/v1",
+      "type": "projection"
+    }
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-source-lineage-index/v1",
+  "write_access": false
+}

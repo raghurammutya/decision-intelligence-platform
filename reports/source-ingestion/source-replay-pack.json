@@ -1,0 +1,126 @@
+{
+  "entries": [
+    {
+      "adapter_version": "1.0.0",
+      "freshness_state": "fresh",
+      "payload_hash": "sha256:cfb338295dc6d04bf292508b4779201053359990caeb730b26eb19930bf3b0ce",
+      "policy_gate": {
+        "checks": {
+          "adapter_certified": true,
+          "lineage_complete": true,
+          "no_authority_leakage": true,
+          "privacy_tags_complete": true,
+          "projection_fresh": true,
+          "schema_supported": true,
+          "spine_valid": true
+        },
+        "decision": "allow_case_attachment",
+        "freshness": {
+          "age_seconds": 0,
+          "freshness_state": "fresh",
+          "freshness_window_seconds": 30,
+          "production_decision_authority": false,
+          "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+          "required_action": "allow",
+          "runtime_authority": false,
+          "schema_version": "dip-source-freshness-evaluation/v1",
+          "source_event_id": "ticker-event-001",
+          "ttl_seconds": 60,
+          "write_access": false
+        },
+        "production_decision_authority": false,
+        "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+        "runtime_authority": false,
+        "schema_version": "dip-source-policy-gate-result/v1",
+        "source_event_id": "ticker-event-001",
+        "unblock_conditions": [],
+        "write_access": false
+      },
+      "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+      "quality_score": {
+        "max_score": 100,
+        "production_decision_authority": false,
+        "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+        "quality_band": "trusted",
+        "runtime_authority": false,
+        "schema_version": "dip-source-quality-score/v1",
+        "score": 100,
+        "score_parts": {
+          "authority_safety": 15,
+          "completeness": 20,
+          "freshness": 20,
+          "lineage": 10,
+          "privacy_tags": 15,
+          "schema_support": 20
+        },
+        "source_event_id": "ticker-event-001",
+        "write_access": false
+      },
+      "schema_version": "trading.market_snapshot/v1",
+      "source_event_id": "ticker-event-001"
+    },
+    {
+      "adapter_version": "1.0.0",
+      "freshness_state": "fresh",
+      "payload_hash": "sha256:3e1c5f73541d318327bdc867bb12adca57debc7ebbf06125819099f471b5a736",
+      "policy_gate": {
+        "checks": {
+          "adapter_certified": true,
+          "lineage_complete": true,
+          "no_authority_leakage": true,
+          "privacy_tags_complete": true,
+          "projection_fresh": true,
+          "schema_supported": true,
+          "spine_valid": true
+        },
+        "decision": "allow_case_attachment",
+        "freshness": {
+          "age_seconds": 0,
+          "freshness_state": "fresh",
+          "freshness_window_seconds": 300,
+          "production_decision_authority": false,
+          "projection_id": "support.ticket_state:v1:ticket-http-001",
+          "required_action": "allow",
+          "runtime_authority": false,
+          "schema_version": "dip-source-freshness-evaluation/v1",
+          "source_event_id": "ticket-http-001",
+          "ttl_seconds": 900,
+          "write_access": false
+        },
+        "production_decision_authority": false,
+        "projection_id": "support.ticket_state:v1:ticket-http-001",
+        "runtime_authority": false,
+        "schema_version": "dip-source-policy-gate-result/v1",
+        "source_event_id": "ticket-http-001",
+        "unblock_conditions": [],
+        "write_access": false
+      },
+      "projection_id": "support.ticket_state:v1:ticket-http-001",
+      "quality_score": {
+        "max_score": 100,
+        "production_decision_authority": false,
+        "projection_id": "support.ticket_state:v1:ticket-http-001",
+        "quality_band": "trusted",
+        "runtime_authority": false,
+        "schema_version": "dip-source-quality-score/v1",
+        "score": 100,
+        "score_parts": {
+          "authority_safety": 15,
+          "completeness": 20,
+          "freshness": 20,
+          "lineage": 10,
+          "privacy_tags": 15,
+          "schema_support": 20
+        },
+        "source_event_id": "ticket-http-001",
+        "write_access": false
+      },
+      "schema_version": "support.ticket_state/v1",
+      "source_event_id": "ticket-http-001"
+    }
+  ],
+  "replay_pack_id": "source-replay-pack-001",
+  "runtime_authority": false,
+  "schema_version": "dip-source-replay-pack/v1",
+  "write_access": false
+}

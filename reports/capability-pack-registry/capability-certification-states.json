@@ -1,0 +1,53 @@
+{
+  "allowed_states": [
+    "candidate",
+    "observed",
+    "certified",
+    "restricted",
+    "revoked"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "dip-policy-preflight",
+      "certification_evidence_complete": false,
+      "runtime_invocation_allowed": false,
+      "state": "observed",
+      "version": "0.1.0-pre"
+    },
+    {
+      "capability_id": "dip-simulation-dry-run",
+      "certification_evidence_complete": false,
+      "runtime_invocation_allowed": false,
+      "state": "observed",
+      "version": "0.1.0-pre"
+    },
+    {
+      "capability_id": "dip-case-evidence-bundle",
+      "certification_evidence_complete": false,
+      "runtime_invocation_allowed": false,
+      "state": "observed",
+      "version": "0.1.0-pre"
+    },
+    {
+      "capability_id": "future-ml-trading-pack-adapter",
+      "certification_evidence_complete": false,
+      "runtime_invocation_allowed": false,
+      "state": "candidate",
+      "version": "0.1.0-pre"
+    }
+  ],
+  "certified_capability_count": 0,
+  "production_decision_execution_authorized": false,
+  "promotion_evidence_required": [
+    "neutral_contract",
+    "policy_hooks",
+    "tenant_isolation",
+    "audit_export",
+    "lineage_export",
+    "failure_mode_tests",
+    "cost_attribution",
+    "rollback_evidence"
+  ],
+  "runtime_integration_authorized": false,
+  "schema_version": "dip-capability-certification-states/v1"
+}

@@ -1,0 +1,11 @@
+{
+  "dev_observed_source_ingestion_ready": true,
+  "failures": [],
+  "live_source_mutation_allowed": false,
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-ingestion-dev-observed-acceptance/v1",
+  "service_id": "source-ingestion-service",
+  "write_access": false
+}

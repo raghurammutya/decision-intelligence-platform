@@ -1,0 +1,22 @@
+{
+  "dev_mode_harness_ready": true,
+  "live_source_called": false,
+  "observed_status": "fixture_observed",
+  "passed": true,
+  "production_decision_authority": false,
+  "quarantine_result_if_invalid": "reports/source-ingestion/quarantine.jsonl",
+  "runtime_authority": false,
+  "sanitized_response_shape": [
+    "_adapter_id",
+    "_sensitive_fields_removed",
+    "last_price",
+    "symbol"
+  ],
+  "schema_version": "dip-real-api-ingestion-harness-report/v1",
+  "sensitive_fields_removed": [
+    "api_key"
+  ],
+  "service_id": "source-ingestion-service",
+  "source_spine_envelope_ref": "reports/source-ingestion/source-spine-envelope-sample.json",
+  "write_access": false
+}

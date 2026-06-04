@@ -1,0 +1,7 @@
+{
+  "api_key": "fixture-secret-must-not-leak",
+  "exchange": "NSE",
+  "last_price": 22500.5,
+  "observed_at": "2026-05-24T00:00:00Z",
+  "symbol": "NIFTY"
+}

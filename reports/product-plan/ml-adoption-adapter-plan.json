@@ -1,0 +1,35 @@
+{
+  "adoption_sequence": [
+    "map ML service evidence to DIP clean contracts",
+    "admit read-only metadata adapters",
+    "pilot dry-run simulation only",
+    "compare ML legacy decision flow against DIP case evidence",
+    "retire legacy service paths only after release-certified DIP replacements exist"
+  ],
+  "blocked_claims": [
+    "ml_runtime_authority",
+    "trading_pack_as_core",
+    "direct_database_contract",
+    "production_decision_execution",
+    "untrusted_marketplace_execution"
+  ],
+  "excluded_from_neutral_core": [
+    "ticker_service",
+    "market_data_service",
+    "data_relay_service",
+    "news_service",
+    "screener_service",
+    "signal_service",
+    "payoff_service",
+    "algo_engine",
+    "execution_service",
+    "order_service",
+    "backend"
+  ],
+  "plan_id": "ml-to-dip-adoption-plan-2026-05-24",
+  "production_decision_authority": false,
+  "relationship": "ML is a future product-pack adopter, not the DIP implementation.",
+  "runtime_authority": false,
+  "schema_version": "dip-ml-adoption-adapter-plan/v1",
+  "write_access": false
+}

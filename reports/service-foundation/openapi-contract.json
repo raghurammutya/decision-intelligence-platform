@@ -1,0 +1,253 @@
+{
+  "info": {
+    "description": "Pre-runtime governed decision review API contract.",
+    "title": "Decision Intelligence Platform Local API",
+    "version": "0.1.0-pre"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/api/v1/blocked-claims": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "GET /api/v1/blocked-claims",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": true,
+        "x-dip-review-action-only": false,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/cases": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "GET /api/v1/cases",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": true,
+        "x-dip-review-action-only": false,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/cases/{case_id}": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "GET /api/v1/cases/{case_id}",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": true,
+        "x-dip-review-action-only": false,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/cases/{case_id}:approve-review": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "POST /api/v1/cases/{case_id}:approve-review",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": false,
+        "x-dip-review-action-only": true,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/cases/{case_id}:assign-reviewer": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "POST /api/v1/cases/{case_id}:assign-reviewer",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": false,
+        "x-dip-review-action-only": true,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/cases/{case_id}:mark-not-applicable": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "POST /api/v1/cases/{case_id}:mark-not-applicable",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": false,
+        "x-dip-review-action-only": true,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/cases/{case_id}:request-changes": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "POST /api/v1/cases/{case_id}:request-changes",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": false,
+        "x-dip-review-action-only": true,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/decisions:intake": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "POST /api/v1/decisions:intake",
+        "x-dip-intake-only": true,
+        "x-dip-read-only": false,
+        "x-dip-review-action-only": false,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/operator-snapshot": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "GET /api/v1/operator-snapshot",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": true,
+        "x-dip-review-action-only": false,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/review-mvp": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "GET /api/v1/review-mvp",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": true,
+        "x-dip-review-action-only": false,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/api/v1/runtime-authority": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "GET /api/v1/runtime-authority",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": true,
+        "x-dip-review-action-only": false,
+        "x-dip-runtime-authority": false
+      }
+    },
+    "/health": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "202": {
+            "description": "Accepted as pre-runtime evidence"
+          },
+          "400": {
+            "description": "Validation failed"
+          }
+        },
+        "summary": "GET /health",
+        "x-dip-intake-only": false,
+        "x-dip-read-only": true,
+        "x-dip-review-action-only": false,
+        "x-dip-runtime-authority": false
+      }
+    }
+  },
+  "x-dip-production-decision-authority": false,
+  "x-dip-runtime-authority": false,
+  "x-dip-write-access": false
+}

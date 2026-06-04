@@ -1,0 +1,22 @@
+{
+  "adapter_id": "trading-pack.ticker.adapter.v1",
+  "command": "python3 -m dip_framework source-adapter-certify --adapter-id trading-pack.ticker.adapter.v1",
+  "passed": true,
+  "production_decision_authority": false,
+  "result": {
+    "adapter_id": "trading-pack.ticker.adapter.v1",
+    "authority_denied": true,
+    "freshness_policy_valid": true,
+    "passed": true,
+    "production_decision_authority": false,
+    "quarantine_path_valid": true,
+    "redaction_valid": true,
+    "runtime_authority": false,
+    "schema_version": "dip-adapter-certification-result/v1",
+    "source_contract_valid": true,
+    "write_access": false
+  },
+  "runtime_authority": false,
+  "schema_version": "dip-adapter-certification-cli-report/v1",
+  "write_access": false
+}

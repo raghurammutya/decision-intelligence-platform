@@ -1,0 +1,67 @@
+{
+  "authority": {
+    "broker_write_authority": false,
+    "execution_authority": false,
+    "mutation_authority": false,
+    "production_decision_authority": false,
+    "proposal_authority": true,
+    "read_authority": true,
+    "replay_authority": true,
+    "simulation_authority": true
+  },
+  "correlation_id": "corr-source-001",
+  "evidence": {
+    "blocked_claims": [
+      "cannot_claim_runtime_execution",
+      "cannot_claim_mutation_authority",
+      "cannot_claim_production_decision_authority"
+    ],
+    "classification": "observed",
+    "freshness_window_seconds": 30,
+    "proves": [
+      "read_market_snapshot_observed",
+      "source_adapter_contract_applied",
+      "no_runtime_execution",
+      "no_external_mutation"
+    ],
+    "source": "api_observed",
+    "ttl_seconds": 60
+  },
+  "idempotency_key": "ticker:NIFTY:2026-05-24T00:00:00Z",
+  "ingested_at": "2026-05-24T00:00:00Z",
+  "lineage": {
+    "adapter_version": "1.0.0",
+    "projection_id": "trading.market_snapshot:v1:ticker-event-001",
+    "schema_version": "trading.market_snapshot/v1",
+    "source_payload_hash": "sha256:cfb338295dc6d04bf292508b4779201053359990caeb730b26eb19930bf3b0ce",
+    "source_registry_ref": "reports/source-ingestion/source-registry.json"
+  },
+  "payload": {
+    "exchange": "NSE",
+    "last_price": 22500.5,
+    "symbol": "NIFTY"
+  },
+  "privacy": {
+    "masking_applied": true,
+    "no_credentials": true,
+    "no_secrets": true,
+    "pii_class": "none",
+    "raw_payload_retained": false,
+    "sensitive_fields_removed": []
+  },
+  "product_pack": "trading-pack",
+  "quality": {
+    "completeness_state": "complete",
+    "freshness_state": "fresh",
+    "normalization_state": "adapter_normalized",
+    "validation_state": "valid",
+    "violations": [],
+    "warnings": []
+  },
+  "source_adapter": "trading-pack.ticker.adapter.v1",
+  "source_event_id": "ticker-event-001",
+  "source_mode": "rest_snapshot",
+  "source_operation": "read_market_snapshot",
+  "source_service": "ticker_service",
+  "spine_version": "dip-source-spine/v1"
+}

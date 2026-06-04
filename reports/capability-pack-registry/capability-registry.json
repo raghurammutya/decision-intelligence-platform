@@ -1,0 +1,58 @@
+{
+  "capabilities": [
+    {
+      "capability_id": "dip-policy-preflight",
+      "certification_state": "observed",
+      "dependencies": [],
+      "explainability_tier": 3,
+      "marketplace_execution_allowed": false,
+      "runtime_invocation_allowed": false,
+      "trust_class": "trusted_internal",
+      "version": "0.1.0-pre"
+    },
+    {
+      "capability_id": "dip-simulation-dry-run",
+      "certification_state": "observed",
+      "dependencies": [
+        "dip-policy-preflight@0.1.0-pre"
+      ],
+      "explainability_tier": 3,
+      "marketplace_execution_allowed": false,
+      "runtime_invocation_allowed": false,
+      "trust_class": "trusted_internal",
+      "version": "0.1.0-pre"
+    },
+    {
+      "capability_id": "dip-case-evidence-bundle",
+      "certification_state": "observed",
+      "dependencies": [
+        "dip-policy-preflight@0.1.0-pre",
+        "dip-simulation-dry-run@0.1.0-pre"
+      ],
+      "explainability_tier": 4,
+      "marketplace_execution_allowed": false,
+      "runtime_invocation_allowed": false,
+      "trust_class": "trusted_internal",
+      "version": "0.1.0-pre"
+    },
+    {
+      "capability_id": "future-ml-trading-pack-adapter",
+      "certification_state": "candidate",
+      "dependencies": [
+        "dip-case-evidence-bundle@0.1.0-pre"
+      ],
+      "explainability_tier": 2,
+      "marketplace_execution_allowed": false,
+      "runtime_invocation_allowed": false,
+      "trust_class": "restricted_external",
+      "version": "0.1.0-pre"
+    }
+  ],
+  "capability_count": 4,
+  "marketplace_execution_authority": false,
+  "production_decision_authority": false,
+  "registry_id": "iteration-d-capability-registry",
+  "runtime_authority": false,
+  "schema_version": "dip-capability-registry/v1",
+  "write_access": false
+}

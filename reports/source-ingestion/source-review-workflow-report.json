@@ -1,0 +1,70 @@
+{
+  "allowed_dispositions": [
+    "approve_as_evidence",
+    "reject",
+    "adapter_fix_required",
+    "source_owner_fix_required"
+  ],
+  "auto_release_from_quarantine": false,
+  "passed": true,
+  "production_decision_authority": false,
+  "queue_count": 1,
+  "reason_required": true,
+  "review_identity_required": true,
+  "runtime_authority": false,
+  "sample_dispositions": [
+    {
+      "actor": "platform-operator",
+      "auto_release": false,
+      "disposition": "approve_as_evidence",
+      "reason": "operator-reviewed source evidence disposition",
+      "reviewed_at": "2026-05-24T00:00:00Z",
+      "runtime_authority": false,
+      "schema_version": "dip-quarantine-disposition-record/v1",
+      "source_event_id": "order-event-unsafe-001",
+      "unblock_condition": "reviewer accepts projection as evidence-only case input",
+      "write_access": false
+    },
+    {
+      "actor": "platform-operator",
+      "auto_release": false,
+      "disposition": "reject",
+      "reason": "operator-reviewed source evidence disposition",
+      "reviewed_at": "2026-05-24T00:00:00Z",
+      "runtime_authority": false,
+      "schema_version": "dip-quarantine-disposition-record/v1",
+      "source_event_id": "order-event-unsafe-001",
+      "unblock_condition": "projection cannot enter case evidence",
+      "write_access": false
+    },
+    {
+      "actor": "platform-operator",
+      "auto_release": false,
+      "disposition": "adapter_fix_required",
+      "reason": "operator-reviewed source evidence disposition",
+      "reviewed_at": "2026-05-24T00:00:00Z",
+      "runtime_authority": false,
+      "schema_version": "dip-quarantine-disposition-record/v1",
+      "source_event_id": "order-event-unsafe-001",
+      "unblock_condition": "adapter must remove validation or mapping failure",
+      "write_access": false
+    },
+    {
+      "actor": "platform-operator",
+      "auto_release": false,
+      "disposition": "source_owner_fix_required",
+      "reason": "operator-reviewed source evidence disposition",
+      "reviewed_at": "2026-05-24T00:00:00Z",
+      "runtime_authority": false,
+      "schema_version": "dip-quarantine-disposition-record/v1",
+      "source_event_id": "order-event-unsafe-001",
+      "unblock_condition": "source owner must correct source data quality",
+      "write_access": false
+    }
+  ],
+  "schema_version": "dip-source-review-workflow-report/v1",
+  "service_id": "source-ingestion-service",
+  "timestamp_required": true,
+  "unblock_condition_required": true,
+  "write_access": false
+}

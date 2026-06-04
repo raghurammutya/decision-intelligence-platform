@@ -1,0 +1,12 @@
+{
+  "accepted_count": 1,
+  "authority_leakage_attempts": 1,
+  "passed": true,
+  "production_decision_authority": false,
+  "quarantined_count": 1,
+  "runtime_authority": false,
+  "schema_version": "dip-operator-source-dashboard-summary/v1",
+  "stale_count": 0,
+  "uncertified_adapter_count": 4,
+  "write_access": false
+}

@@ -1,0 +1,14 @@
+{
+  "app_type": "dependency_free_app_object",
+  "fastapi_equivalent": true,
+  "identity_middleware": "local_signed_operator_token_fixture",
+  "json_adapter_retained": true,
+  "live_openapi_generated": true,
+  "marketplace_execution_authority": false,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-pre-runtime-app-contract/v1",
+  "storage_adapter": "sqlite_pilot",
+  "ui_served_by_app": true,
+  "write_access": false
+}

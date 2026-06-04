@@ -1,0 +1,11 @@
+{
+  "failures": [],
+  "passed": true,
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-source-ingestion-adoption-acceptance/v1",
+  "service_id": "source-ingestion-service",
+  "source_data_can_become_evidence": true,
+  "source_ingestion_can_execute": false,
+  "write_access": false
+}

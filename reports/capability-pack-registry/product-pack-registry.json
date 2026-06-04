@@ -1,0 +1,44 @@
+{
+  "product_packs": [
+    {
+      "consumed_capabilities": [
+        "dip-policy-preflight",
+        "dip-simulation-dry-run",
+        "dip-case-evidence-bundle"
+      ],
+      "owned_decisions": [
+        "support-review-readiness"
+      ],
+      "product_id": "support-decision-review",
+      "product_pack_id": "support-decision-review-pack",
+      "product_pack_version": "0.1.0-pre",
+      "provided_capabilities": [
+        "ticket-routing-policy-fixture"
+      ],
+      "runtime_authority_level": "none",
+      "shared_certified_services_used": []
+    },
+    {
+      "consumed_capabilities": [
+        "dip-policy-preflight",
+        "dip-case-evidence-bundle"
+      ],
+      "owned_decisions": [
+        "strategy-script-readiness",
+        "broker-action-admission"
+      ],
+      "product_id": "future-ml-trading-decisions",
+      "product_pack_id": "future-ml-trading-decision-pack",
+      "product_pack_version": "0.1.0-pre",
+      "provided_capabilities": [
+        "future-ml-trading-pack-adapter"
+      ],
+      "runtime_authority_level": "none",
+      "shared_certified_services_used": []
+    }
+  ],
+  "production_decision_execution_authorized": false,
+  "registry_id": "iteration-d-product-pack-registry",
+  "runtime_integration_authorized": false,
+  "schema_version": "dip-product-pack-registry/v1"
+}

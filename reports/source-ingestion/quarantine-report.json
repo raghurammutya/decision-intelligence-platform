@@ -1,0 +1,12 @@
+{
+  "failures": [
+    "blocked authority must be false: execution_authority"
+  ],
+  "production_decision_authority": false,
+  "projection_id": "trading.order_state:v1:order-event-unsafe-001",
+  "runtime_authority": false,
+  "schema_version": "dip-source-spine-validation/v1",
+  "source_event_id": "order-event-unsafe-001",
+  "valid": false,
+  "write_access": false
+}

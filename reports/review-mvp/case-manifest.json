@@ -1,0 +1,17 @@
+{
+  "append_only": true,
+  "case_id": "review-mvp-case-001",
+  "delete_authority": false,
+  "event_count": 6,
+  "event_hashes": [
+    "0b239be31d966a5822e939d2226f3d7ad53c6b869cac450b2b185a70ed6cf3fd",
+    "056ff6c848dadb00c915c176cd2b72e0d2e0eacc55b574c30f69962203739b82",
+    "21e34edac7cfcb06abe6413208dc8b281feeab5c0bd21f0a8b7c6cf41c762b6e",
+    "f38285bef1375c3666ce9ed1cc89060a58e146f7b93b44ace74b0a0dc7c947ab",
+    "54c262c79446c69a60c99d5023bae7201f53a9c5a42676e0495daed4ee24a431",
+    "cf09d36f867edcae6211c13810d2d70adb66637a069eff4b11dc010f7d0346d1"
+  ],
+  "manifest_hash": "eb8a18e03cac07d9510fcb92f9aef1e3248a61904b5958fa96e52d433fc56d7b",
+  "runtime_authority": false,
+  "schema_version": "dip-case-store-manifest/v1"
+}

@@ -1,0 +1,44 @@
+{
+  "pages": [
+    {
+      "has_navigation": true,
+      "has_runtime_denial": true,
+      "path": "/ui",
+      "status": 200
+    },
+    {
+      "has_navigation": true,
+      "has_runtime_denial": true,
+      "path": "/ui/cases",
+      "status": 200
+    },
+    {
+      "has_navigation": true,
+      "has_runtime_denial": true,
+      "path": "/ui/review-queue",
+      "status": 200
+    },
+    {
+      "has_navigation": true,
+      "has_runtime_denial": true,
+      "path": "/ui/investigation",
+      "status": 200
+    },
+    {
+      "has_navigation": true,
+      "has_runtime_denial": true,
+      "path": "/ui/capabilities",
+      "status": 200
+    },
+    {
+      "has_navigation": true,
+      "has_runtime_denial": true,
+      "path": "/ui/governance",
+      "status": 200
+    }
+  ],
+  "passed": true,
+  "runtime_authority": false,
+  "schema_version": "dip-operator-ui-smoke-report/v1",
+  "write_access": false
+}

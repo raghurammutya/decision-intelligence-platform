@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "production_decision_authority": false,
+  "progressive_disclosure_model": "trust_summary_first_evidence_on_demand",
+  "runtime_authority": false,
+  "schema_version": "dip-operator-ui-workflow-acceptance/v1",
+  "workflows": [
+    {
+      "path": "/ui/cases",
+      "runtime_denial_visible": true,
+      "status": 200,
+      "trust_summary_visible": true,
+      "workflow": "case_list"
+    },
+    {
+      "path": "/ui/review-queue",
+      "runtime_denial_visible": true,
+      "status": 200,
+      "trust_summary_visible": true,
+      "workflow": "review_queue"
+    },
+    {
+      "path": "/ui/investigation",
+      "runtime_denial_visible": true,
+      "status": 200,
+      "trust_summary_visible": true,
+      "workflow": "case_investigation"
+    },
+    {
+      "path": "/ui/investigation",
+      "runtime_denial_visible": true,
+      "status": 200,
+      "trust_summary_visible": true,
+      "workflow": "evidence_bundle"
+    },
+    {
+      "path": "/ui/review-queue",
+      "runtime_denial_visible": true,
+      "status": 200,
+      "trust_summary_visible": true,
+      "workflow": "approval_panel"
+    },
+    {
+      "path": "/ui/capabilities",
+      "runtime_denial_visible": true,
+      "status": 200,
+      "trust_summary_visible": true,
+      "workflow": "capability_registry"
+    },
+    {
+      "path": "/ui/governance",
+      "runtime_denial_visible": true,
+      "status": 200,
+      "trust_summary_visible": true,
+      "workflow": "audit_export"
+    }
+  ],
+  "write_access": false
+}

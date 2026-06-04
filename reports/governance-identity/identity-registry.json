@@ -1,0 +1,50 @@
+{
+  "ai_identity_excluded_from_approval_roles": true,
+  "external_identity_provider_observed": false,
+  "identities": [
+    {
+      "ai_identity": false,
+      "display_name": "Platform Operator",
+      "identity_id": "platform-operator",
+      "roles": [
+        "reviewer",
+        "case_investigator"
+      ]
+    },
+    {
+      "ai_identity": true,
+      "display_name": "DIP Agent",
+      "identity_id": "dip-agent",
+      "roles": [
+        "proposal_writer"
+      ]
+    }
+  ],
+  "live_mfa_claim_observed": false,
+  "production_decision_authority": false,
+  "roles": [
+    {
+      "authorities": [
+        "proposal_authority"
+      ],
+      "role": "proposal_writer"
+    },
+    {
+      "authorities": [
+        "read_authority",
+        "approval_authority"
+      ],
+      "role": "reviewer"
+    },
+    {
+      "authorities": [
+        "read_authority",
+        "replay_authority"
+      ],
+      "role": "case_investigator"
+    }
+  ],
+  "runtime_authority": false,
+  "schema_version": "dip-identity-registry/v1",
+  "write_access": false
+}

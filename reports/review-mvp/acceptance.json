@@ -1,0 +1,15 @@
+{
+  "acceptance_id": "review-mvp-acceptance-2026-05-24",
+  "ai_approval_allowed": false,
+  "case_manifest_valid": true,
+  "changed_outcome_count": 3,
+  "failures": [],
+  "passed": true,
+  "preflight_decision": "approval_required",
+  "production_decision_authority": false,
+  "runtime_authority": false,
+  "schema_version": "dip-review-mvp-acceptance/v1",
+  "side_effects_executed": false,
+  "simulation_case_count": 3,
+  "write_access": false
+}
